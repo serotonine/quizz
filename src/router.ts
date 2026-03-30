@@ -1,0 +1,33 @@
+import { createRouter, createWebHistory, type Router } from "vue-router";
+
+const router: Router = createRouter({
+  history: createWebHistory(),
+  routes: [
+    {
+      name: "home",
+      path: "/",
+      component: () => import("./components/Home.vue"),
+    },
+    {
+      name: "quizz",
+      path: "/quizz/:id",
+      component: () => import("./components/Quizz.vue"),
+    },
+
+    // {
+    //   path: "/:404(.*)",
+    //   component: () => import("./pages/QuatreCentQuatre.vue"),
+    // },
+  ],
+});
+// Navigation guards.
+// router.beforeEach((to, _, next) => {
+//   if (to.meta.requireAuth && !store.getters.isAuthenticated) {
+//     next("/login");
+//   } else if (to.meta.requireUnAuth && store.getters.isAuthenticated) {
+//     next("/coaches");
+//   } else {
+//     next();
+//   }
+// });
+export default router;

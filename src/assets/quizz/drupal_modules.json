@@ -1,0 +1,404 @@
+{
+  "quizz": [
+    {
+      "id": 1,
+      "question": "You are building a landing page using the Builder module where each section displays different product categories. You want to dynamically filter each View based on the taxonomy term present in the URL. Which configuration do you set in the View?",
+      "qcm": [
+        { "id": 11, "text": "Add a contextual filter for Taxonomy Term ID from URL argument", "correct": true },
+        { "id": 12, "text": "Add an exposed filter for Taxonomy Term", "correct": false },
+        { "id": 13, "text": "Use the Pager settings to switch categories", "correct": false },
+        { "id": 14, "text": "Override theme templates per term", "correct": false }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Your site uses Builder to create a custom node layout. You embed a View block showing related content. You want it to automatically show content created by the same author as the current node. How do you configure the View?",
+      "qcm": [
+        { "id": 21, "text": "Add contextual filter for Author ID with default value 'User ID from logged-in user'", "correct": false },
+        { "id": 22, "text": "Add contextual filter for Author ID with default value 'Author of the content viewed'", "correct": true },
+        { "id": 23, "text": "Use an exposed filter for Author ID", "correct": false },
+        { "id": 24, "text": "Create a custom block plugin", "correct": false }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "You need to create a layout where each content type has its own unique View embedded, but you don’t want to manually add the View to each layout. How can you achieve this with Builder and Views?",
+      "qcm": [
+        { "id": 31, "text": "Use Builder’s layout overrides per content type and embed the correct View", "correct": true },
+        { "id": 32, "text": "Create a single View with no filters", "correct": false },
+        { "id": 33, "text": "Use CSS media queries to switch Views", "correct": false },
+        { "id": 34, "text": "Modify theme templates directly", "correct": false }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "You’ve built a View to display a list of events. On the landing page you want the list filtered by the current month without user interaction. Which setup is best?",
+      "qcm": [
+        { "id": 41, "text": "Contextual filter on Event Date with default value 'Current date' and 'Month granularity'", "correct": true },
+        { "id": 42, "text": "Expose filter for Event Date", "correct": false },
+        { "id": 43, "text": "Use a custom theme template", "correct": false },
+        { "id": 44, "text": "Hardcode the SQL in a custom module", "correct": false }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "In Builder you’ve embedded a View block with contextual filters. When you edit a node layout preview, the View displays all content instead of filtered results. What’s the most likely reason?",
+      "qcm": [
+        { "id": 51, "text": "Default contextual filter values are not set for preview mode", "correct": true },
+        { "id": 52, "text": "The View is not cached", "correct": false },
+        { "id": 53, "text": "The layout section is disabled", "correct": false },
+        { "id": 54, "text": "The View is missing relationships", "correct": false }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "You want to improve the performance of a View embedded in Builder showing thousands of records. Which combination helps most?",
+      "qcm": [
+        { "id": 61, "text": "Enable Views caching and reduce fields displayed", "correct": true },
+        { "id": 62, "text": "Add more contextual filters without caching", "correct": false },
+        { "id": 63, "text": "Disable all caching and use AJAX", "correct": false },
+        { "id": 64, "text": "Switch to CSS aggregation", "correct": false }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "You’re using Builder to create a custom dashboard for logged-in users. Each user should see only their own orders from a View. What’s the correct contextual filter setup?",
+      "qcm": [
+        { "id": 71, "text": "Contextual filter on User ID with default 'Logged-in user ID'", "correct": true },
+        { "id": 72, "text": "Expose filter on User ID", "correct": false },
+        { "id": 73, "text": "Relationship to taxonomy terms", "correct": false },
+        { "id": 74, "text": "Pager limited to one", "correct": false }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "You created a View of articles grouped by category and placed it in a Builder layout. You want each category page to automatically filter the View to that category without extra configurations. What’s your best approach?",
+      "qcm": [
+        { "id": 81, "text": "Use contextual filter for Category Taxonomy Term ID from URL", "correct": true },
+        { "id": 82, "text": "Use exposed filter for Category", "correct": false },
+        { "id": 83, "text": "Add a theme template for each category", "correct": false },
+        { "id": 84, "text": "Use a different block per category", "correct": false }
+      ]
+    },
+    {
+      "id": 9,
+      "question": "A Builder layout uses multiple Views on one page. One View must refresh without reloading the entire page when filters change. Which configuration achieves this?",
+      "qcm": [
+        { "id": 91, "text": "Enable AJAX in the View display settings", "correct": true },
+        { "id": 92, "text": "Enable contextual filter", "correct": false },
+        { "id": 93, "text": "Add multiple pagers", "correct": false },
+        { "id": 94, "text": "Use theme override", "correct": false }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "You’re tasked with building a content listing View that appears in different Builder layouts with different filters applied automatically. Which is the most scalable approach?",
+      "qcm": [
+        { "id": 101, "text": "Create a single View with contextual filters and pass different arguments per layout", "correct": true },
+        { "id": 102, "text": "Create separate Views for each layout", "correct": false },
+        { "id": 103, "text": "Use CSS display:none for unwanted content", "correct": false },
+        { "id": 104, "text": "Manually override theme templates per layout", "correct": false }
+      ]
+    },
+    {
+      "id": 11,
+      "question": "You’ve built a View to show a list of upcoming webinars. The View is embedded in a Builder layout. Each webinar node page should display only related webinars based on a shared taxonomy term. How do you achieve this?",
+      "qcm": [
+        { "id": 111, "text": "Add contextual filter for Taxonomy Term ID with default value 'Taxonomy term from node'", "correct": true },
+        { "id": 112, "text": "Use exposed filter for taxonomy term", "correct": false },
+        { "id": 113, "text": "Hardcode SQL conditions", "correct": false },
+        { "id": 114, "text": "Create a separate View per taxonomy term", "correct": false }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "You’re creating a content dashboard using Builder. One section should show all nodes edited within the past 7 days by the logged-in user. Which View setup works best?",
+      "qcm": [
+        { "id": 121, "text": "Contextual filter on User ID (logged-in user) and filter criteria 'Content updated within past 7 days'", "correct": true },
+        { "id": 122, "text": "Exposed filter for date updated", "correct": false },
+        { "id": 123, "text": "Theme override for date", "correct": false },
+        { "id": 124, "text": "Use CSS to hide other nodes", "correct": false }
+      ]
+    },
+    {
+      "id": 13,
+      "question": "Your Builder layout embeds a View with AJAX enabled. The pager works, but contextual filters don’t seem to apply on the second page. What is the likely cause?",
+      "qcm": [
+        { "id": 131, "text": "Contextual filter values are not being passed via AJAX requests", "correct": true },
+        { "id": 132, "text": "Caching disabled on the View", "correct": false },
+        { "id": 133, "text": "The Builder layout section is locked", "correct": false },
+        { "id": 134, "text": "Exposed filters conflict with contextual filters", "correct": false }
+      ]
+    },
+    {
+      "id": 14,
+      "question": "You want to create a layout where a View lists only unpublished content for admin users and hides it for everyone else. How can you do this with Builder and Views?",
+      "qcm": [
+        { "id": 141, "text": "Use View access control and Builder section permissions together", "correct": true },
+        { "id": 142, "text": "Enable AJAX on the View", "correct": false },
+        { "id": 143, "text": "Create a custom block plugin", "correct": false },
+        { "id": 144, "text": "Add a pager and limit to one", "correct": false }
+      ]
+    },
+    {
+      "id": 15,
+      "question": "You are asked to build a 'Featured Author' landing page. The Builder layout should show author details and a list of their articles automatically when viewing their profile. How do you configure the View?",
+      "qcm": [
+        { "id": 151, "text": "Contextual filter on Author ID from URL user ID", "correct": true },
+        { "id": 152, "text": "Exposed filter on Author ID", "correct": false },
+        { "id": 153, "text": "Hardcode the author in the SQL query", "correct": false },
+        { "id": 154, "text": "Use theme suggestion for author profiles", "correct": false }
+      ]
+    },
+    {
+      "id": 16,
+      "question": "You’re embedding a View in a Builder layout that lists events by month. Users should be able to switch months via a drop-down. Which is the most efficient approach?",
+      "qcm": [
+        { "id": 161, "text": "Expose a filter for Event Date (month) and enable AJAX", "correct": true },
+        { "id": 162, "text": "Create a separate View per month", "correct": false },
+        { "id": 163, "text": "Use contextual filters only", "correct": false },
+        { "id": 164, "text": "Hardcode months in template files", "correct": false }
+      ]
+    },
+    {
+      "id": 17,
+      "question": "Your Builder layout has multiple sections each with a View block. One View’s contextual filter should use the current node ID while another uses the logged-in user ID. How do you manage this cleanly?",
+      "qcm": [
+        { "id": 171, "text": "Configure contextual filters individually per View with different default values", "correct": true },
+        { "id": 172, "text": "Use one View with all contextual filters applied globally", "correct": false },
+        { "id": 173, "text": "Embed Views using PHP code directly", "correct": false },
+        { "id": 174, "text": "Duplicate the Builder layout for each case", "correct": false }
+      ]
+    },
+    {
+      "id": 18,
+      "question": "You need to list nodes from a custom entity type in a Builder layout. The View should display only items tagged with the same taxonomy as the current page. What is the best approach?",
+      "qcm": [
+        { "id": 181, "text": "Add relationship to the taxonomy and use contextual filter from URL", "correct": true },
+        { "id": 182, "text": "Expose filter for taxonomy", "correct": false },
+        { "id": 183, "text": "Create a theme template for each taxonomy term", "correct": false },
+        { "id": 184, "text": "Write a custom SQL query block", "correct": false }
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Your View embedded in Builder shows the correct results on the first load but loses filter context after navigating with AJAX. How can you ensure contextual filters persist?",
+      "qcm": [
+        { "id": 191, "text": "Enable 'Use AJAX' and pass contextual arguments through URL or exposed inputs", "correct": true },
+        { "id": 192, "text": "Disable caching entirely", "correct": false },
+        { "id": 193, "text": "Duplicate the View for AJAX pages", "correct": false },
+        { "id": 194, "text": "Add a theme suggestion for AJAX mode", "correct": false }
+      ]
+    },
+    {
+      "id": 20,
+      "question": "You’re asked to create a page using Builder where a View lists all content of the same content type as the page being viewed. Which contextual filter setup works best?",
+      "qcm": [
+        { "id": 201, "text": "Contextual filter for Content Type with default value 'Content type from current node'", "correct": true },
+        { "id": 202, "text": "Expose filter for Content Type", "correct": false },
+        { "id": 203, "text": "Hardcode content type in the View", "correct": false },
+        { "id": 204, "text": "Create separate Views per content type", "correct": false }
+      ]
+    },
+    {
+      "id": 31,
+      "question": "You’re building a Builder layout with a View showing content from multiple content types. You need to group results by content type dynamically on the page. What’s the best approach?",
+      "qcm": [
+        { "id": 311, "text": "Enable 'Group by Content Type' in the View and use contextual filter 'Content Type from current node'", "correct": true },
+        { "id": 312, "text": "Expose filter for Content Type and let users pick", "correct": false },
+        { "id": 313, "text": "Duplicate Views for each content type", "correct": false },
+        { "id": 314, "text": "Use CSS to add headings", "correct": false }
+      ]
+    },
+    {
+      "id": 32,
+      "question": "Your Builder layout includes a View of 'Projects'. Each project node should show only team members assigned to it. What is the most scalable configuration?",
+      "qcm": [
+        { "id": 321, "text": "Add relationship to team member entity and contextual filter on Project ID from URL", "correct": true },
+        { "id": 322, "text": "Expose filter for Project ID", "correct": false },
+        { "id": 323, "text": "Create one View per project", "correct": false },
+        { "id": 324, "text": "Hardcode SQL for each team", "correct": false }
+      ]
+    },
+    {
+      "id": 33,
+      "question": "You’re building a Builder layout with a View listing the 10 most recent comments across multiple content types. You need to filter by 'commented entity type' automatically based on the page. How do you achieve this?",
+      "qcm": [
+        { "id": 331, "text": "Use contextual filter on 'Entity Type' with default from URL context", "correct": true },
+        { "id": 332, "text": "Expose filter for 'Entity Type'", "correct": false },
+        { "id": 333, "text": "Create separate Views per entity type", "correct": false },
+        { "id": 334, "text": "Hardcode entity type in template", "correct": false }
+      ]
+    },
+    {
+      "id": 34,
+      "question": "Your Builder layout uses a View to display 'Related Products'. The View pulls the current product ID from the URL. In preview mode it shows nothing. What must you configure?",
+      "qcm": [
+        { "id": 341, "text": "Provide a default argument for contextual filter (e.g. fixed product ID) in preview mode", "correct": true },
+        { "id": 342, "text": "Enable AJAX on the View", "correct": false },
+        { "id": 343, "text": "Switch the View to REST export", "correct": false },
+        { "id": 344, "text": "Duplicate the View for preview", "correct": false }
+      ]
+    },
+    {
+      "id": 35,
+      "question": "You’re creating a 'User Dashboard' Builder layout. You want to show a View of orders filtered by both logged-in user ID and a custom field 'Order Status' passed in the URL. How should you configure it?",
+      "qcm": [
+        { "id": 351, "text": "Two contextual filters: one for User ID (logged-in), one for Order Status from URL argument", "correct": true },
+        { "id": 352, "text": "Expose filter for Order Status only", "correct": false },
+        { "id": 353, "text": "Use one contextual filter with two arguments combined", "correct": false },
+        { "id": 354, "text": "Hardcode Order Status in the View query", "correct": false }
+      ]
+    },
+    {
+      "id": 36,
+      "question": "Your Builder layout needs to display a View that shows different layouts (grid or table) depending on the user role. What is the best practice?",
+      "qcm": [
+        { "id": 361, "text": "Use multiple View displays (one per format) and conditional Builder sections based on user role", "correct": true },
+        { "id": 362, "text": "Expose filter for user role", "correct": false },
+        { "id": 363, "text": "Hardcode CSS to switch layouts", "correct": false },
+        { "id": 364, "text": "Duplicate the View for each role in code", "correct": false }
+      ]
+    },
+    {
+      "id": 37,
+      "question": "You have a Builder layout using a View of events. You want to display only events happening in the user’s timezone. What is the cleanest approach?",
+      "qcm": [
+        { "id": 371, "text": "Add contextual filter for Date adjusted to user timezone using Views date filters", "correct": true },
+        { "id": 372, "text": "Expose filter for timezone", "correct": false },
+        { "id": 373, "text": "Create one View per timezone", "correct": false },
+        { "id": 374, "text": "Hardcode timezone offset in the template", "correct": false }
+      ]
+    },
+    {
+      "id": 38,
+      "question": "You’re building a Builder layout with multiple Views. One View shows a summary of content counts per category. Clicking a category should filter a second View on the same page. How do you achieve this?",
+      "qcm": [
+        { "id": 381, "text": "Use contextual filters with exposed inputs and AJAX to pass the category term to the second View", "correct": true },
+        { "id": 382, "text": "Duplicate Views for each category", "correct": false },
+        { "id": 383, "text": "Hardcode category IDs in PHP", "correct": false },
+        { "id": 384, "text": "Use theme suggestions per category", "correct": false }
+      ]
+    },
+    {
+      "id": 39,
+      "question": "You want to add a View block inside a Builder layout that displays 'Most read articles' but must exclude the current article. What’s the best approach?",
+      "qcm": [
+        { "id": 391, "text": "Add contextual filter for Node ID and exclude current node", "correct": true },
+        { "id": 392, "text": "Expose filter for Node ID", "correct": false },
+        { "id": 393, "text": "Duplicate the View without current node manually", "correct": false },
+        { "id": 394, "text": "Use CSS to hide the current node row", "correct": false }
+      ]
+    },
+    {
+      "id": 40,
+      "question": "Your Builder layout uses a View listing content with a contextual filter on Node ID. For some content types the ID doesn’t exist in the View results, but you still want a default 'fallback' list. How do you configure this?",
+      "qcm": [
+        { "id": 401, "text": "Set a default argument and provide fallback value for contextual filter when no result", "correct": true },
+        { "id": 402, "text": "Expose filter for Node ID", "correct": false },
+        { "id": 403, "text": "Duplicate the View with a fallback", "correct": false },
+        { "id": 404, "text": "Use a theme template fallback", "correct": false }
+      ]
+    },
+    {
+      "id": 41,
+      "question": "You’re creating a Builder layout for a 'Course Portal'. You need a View to show only modules the logged-in user has completed, stored in a custom entity reference field. What’s the most robust configuration?",
+      "qcm": [
+        { "id": 411, "text": "Add relationship to the custom entity and contextual filter for User ID (logged-in user)", "correct": true },
+        { "id": 412, "text": "Expose filter for User ID", "correct": false },
+        { "id": 413, "text": "Create separate Views per user", "correct": false },
+        { "id": 414, "text": "Hardcode entity IDs in SQL", "correct": false }
+      ]
+    },
+    {
+      "id": 42,
+      "question": "You need to display a View of related blog posts in a Builder layout, but only those published within the last 30 days. What’s the cleanest approach?",
+      "qcm": [
+        { "id": 421, "text": "Use contextual filter for taxonomy and filter criteria 'Published date in last 30 days'", "correct": true },
+        { "id": 422, "text": "Expose filter for date published", "correct": false },
+        { "id": 423, "text": "Duplicate the View monthly", "correct": false },
+        { "id": 424, "text": "Hardcode the SQL date conditions", "correct": false }
+      ]
+    },
+    {
+      "id": 43,
+      "question": "Your Builder layout should display a View of team members. If no team members exist for the current project, you want to display a default message block. How do you set this up?",
+      "qcm": [
+        { "id": 431, "text": "Use 'No results behavior' in the View to display a block or message", "correct": true },
+        { "id": 432, "text": "Expose filter for project ID", "correct": false },
+        { "id": 433, "text": "Duplicate the View with a default", "correct": false },
+        { "id": 434, "text": "Add a custom template with message", "correct": false }
+      ]
+    },
+    {
+      "id": 44,
+      "question": "You have a multilingual Builder layout. A View shows related content but should automatically switch language based on the node being viewed. Which configuration ensures this?",
+      "qcm": [
+        { "id": 441, "text": "Enable 'Filter by content language' and use contextual filter 'Language from current content'", "correct": true },
+        { "id": 442, "text": "Expose filter for language", "correct": false },
+        { "id": 443, "text": "Duplicate the View per language", "correct": false },
+        { "id": 444, "text": "Use CSS to hide other languages", "correct": false }
+      ]
+    },
+    {
+      "id": 45,
+      "question": "You’re creating a Builder dashboard where editors can see only content pending their review. This requires checking a custom 'Reviewer' field. How do you configure the View?",
+      "qcm": [
+        { "id": 451, "text": "Contextual filter on 'Reviewer User ID' with default logged-in user", "correct": true },
+        { "id": 452, "text": "Expose filter for Reviewer User ID", "correct": false },
+        { "id": 453, "text": "Create separate Views per editor", "correct": false },
+        { "id": 454, "text": "Hardcode the reviewer IDs", "correct": false }
+      ]
+    },
+    {
+      "id": 46,
+      "question": "Your Builder layout contains a View block with 'AJAX pager' enabled. You notice that exposed filters reset after paging. What’s the likely cause?",
+      "qcm": [
+        { "id": 461, "text": "The View isn’t preserving exposed filter parameters in the AJAX request", "correct": true },
+        { "id": 462, "text": "Caching is disabled", "correct": false },
+        { "id": 463, "text": "Contextual filters conflict with AJAX", "correct": false },
+        { "id": 464, "text": "The block theme is missing", "correct": false }
+      ]
+    },
+    {
+      "id": 47,
+      "question": "You’re building a Builder layout with a View of 'Most Active Users'. You want to calculate totals by counting comments and nodes per user. What’s the optimal View setup?",
+      "qcm": [
+        { "id": 471, "text": "Use aggregation with relationships to nodes and comments grouped by user ID", "correct": true },
+        { "id": 472, "text": "Expose filter for user ID", "correct": false },
+        { "id": 473, "text": "Create multiple Views and merge results", "correct": false },
+        { "id": 474, "text": "Hardcode SQL count in a template", "correct": false }
+      ]
+    },
+    {
+      "id": 48,
+      "question": "You’re adding a View to a Builder layout that should output a CSV file of filtered content for download. Which View display type is required?",
+      "qcm": [
+        { "id": 481, "text": "Data Export or REST Export display with CSV style plugin", "correct": true },
+        { "id": 482, "text": "Block display with pager", "correct": false },
+        { "id": 483, "text": "Attachment display", "correct": false },
+        { "id": 484, "text": "Page display with AJAX", "correct": false }
+      ]
+    },
+    {
+      "id": 49,
+      "question": "Your Builder layout shows a View of 'Upcoming Webinars'. Each webinar node page should automatically highlight its own row in the View. How can you do this?",
+      "qcm": [
+        { "id": 491, "text": "Use contextual filter for Node ID and add a field template to highlight the current item", "correct": true },
+        { "id": 492, "text": "Expose filter for Node ID", "correct": false },
+        { "id": 493, "text": "Duplicate the View with highlighted rows", "correct": false },
+        { "id": 494, "text": "Use CSS targeting all rows", "correct": false }
+      ]
+    },
+    {
+      "id": 50,
+      "question": "You’re building a Builder layout for a 'Partner Portal'. Partners should see only documents tagged with their assigned taxonomy term. What’s the best View configuration?",
+      "qcm": [
+        { "id": 501, "text": "Contextual filter on taxonomy term with default from logged-in user’s profile field", "correct": true },
+        { "id": 502, "text": "Expose filter for taxonomy term", "correct": false },
+        { "id": 503, "text": "Create separate Views per partner", "correct": false },
+        { "id": 504, "text": "Hardcode taxonomy terms in SQL", "correct": false }
+      ]
+    }
+  ]
+}

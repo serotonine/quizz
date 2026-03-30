@@ -1,0 +1,832 @@
+{
+  "quizz": [
+    {
+      "id": 1,
+      "question": "Vous avez plusieurs éléments `<div>` avec la classe `.item`. Vous voulez ajouter un attribut `data-index` correspondant à leur position dans le DOM. Comment faire avec jQuery ?",
+      "qcm": [
+        {
+          "id": 11,
+          "text": "$('.item').each((i, el) => $(el).attr('data-index', i))",
+          "correct": true
+        },
+        {
+          "id": 12,
+          "text": "$('.item').attr('data-index', 0)",
+          "correct": false
+        },
+        {
+          "id": 13,
+          "text": "$('.item').map((i, el) => el.dataset.index = i)",
+          "correct": false
+        },
+        {
+          "id": 14,
+          "text": "$('.item').forEach((el, i) => el.data('index', i))",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Vous voulez supprimer tous les éléments `<p>` qui sont vides ou ne contiennent que des espaces. Quelle méthode jQuery est la plus appropriée ?",
+      "qcm": [
+        {
+          "id": 21,
+          "text": "$('p').filter(function() { return !$(this).text().trim(); }).remove()",
+          "correct": true
+        },
+        { "id": 22, "text": "$('p:empty').remove()", "correct": false },
+        { "id": 23, "text": "$('p').each($(this).remove())", "correct": false },
+        { "id": 24, "text": "$('p').hide()", "correct": false }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Comment écouter un événement click sur un élément qui sera ajouté dynamiquement au DOM ?",
+      "qcm": [
+        {
+          "id": 31,
+          "text": "$(document).on('click', '.dynamic-item', function() { ... })",
+          "correct": true
+        },
+        {
+          "id": 32,
+          "text": "$('.dynamic-item').click(function() { ... })",
+          "correct": false
+        },
+        {
+          "id": 33,
+          "text": "$('.dynamic-item').bind('click', function() { ... })",
+          "correct": false
+        },
+        {
+          "id": 34,
+          "text": "$('.dynamic-item').delegate(function() { ... })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Vous voulez effectuer une animation personnalisée sur un élément `<div>` et exécuter du code lorsque l’animation est terminée. Quelle syntaxe est correcte ?",
+      "qcm": [
+        {
+          "id": 41,
+          "text": "$('div').animate({height: '200px'}, 500, function() { console.log('Done'); })",
+          "correct": true
+        },
+        {
+          "id": 42,
+          "text": "$('div').animate({height: '200px'}).then(function() { console.log('Done'); })",
+          "correct": false
+        },
+        {
+          "id": 43,
+          "text": "$('div').css('height', '200px').done(function() { console.log('Done'); })",
+          "correct": false
+        },
+        {
+          "id": 44,
+          "text": "$('div').fadeIn(500, function() { console.log('Done'); })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Vous souhaitez exécuter plusieurs animations en séquence sur un élément sans utiliser de callbacks imbriqués. Quelle approche jQuery moderne est recommandée ?",
+      "qcm": [
+        {
+          "id": 51,
+          "text": "$('div').fadeIn(500).fadeOut(500).slideDown(500)",
+          "correct": true
+        },
+        {
+          "id": 52,
+          "text": "$('div').animate({opacity: 1}, 500); $('div').animate({opacity: 0}, 500);",
+          "correct": false
+        },
+        {
+          "id": 53,
+          "text": "$('div').queue(function(next){ ... });",
+          "correct": false
+        },
+        {
+          "id": 54,
+          "text": "$('div').bind('animation', function() { ... })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Vous voulez récupérer toutes les données attachées à un élément via jQuery `.data()`. Quelle méthode est correcte ?",
+      "qcm": [
+        { "id": 61, "text": "$('#myElement').data()", "correct": true },
+        { "id": 62, "text": "$('#myElement').attr('data')", "correct": false },
+        { "id": 63, "text": "$('#myElement').dataset()", "correct": false },
+        { "id": 64, "text": "$('#myElement').getData()", "correct": false }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Comment éviter que plusieurs handlers soient attachés au même élément pour le même événement ?",
+      "qcm": [
+        {
+          "id": 71,
+          "text": "$('#btn').off('click').on('click', handler)",
+          "correct": true
+        },
+        {
+          "id": 72,
+          "text": "$('#btn').bind('click', handler)",
+          "correct": false
+        },
+        {
+          "id": 73,
+          "text": "$('#btn').on('click', handler, true)",
+          "correct": false
+        },
+        { "id": 74, "text": "$('#btn').click(handler)", "correct": false }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Vous voulez faire une requête AJAX GET et traiter la réponse JSON automatiquement. Quelle syntaxe est correcte ?",
+      "qcm": [
+        {
+          "id": 81,
+          "text": "$.getJSON('/api/data', function(data) { console.log(data); })",
+          "correct": true
+        },
+        {
+          "id": 82,
+          "text": "$.ajax('/api/data', { type: 'POST', dataType: 'json' })",
+          "correct": false
+        },
+        {
+          "id": 83,
+          "text": "$('#element').load('/api/data')",
+          "correct": false
+        },
+        {
+          "id": 84,
+          "text": "$.get('/api/data', 'json', function(data) { console.log(data); })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Vous avez une table HTML et voulez ajouter une ligne `<tr>` au début. Quelle méthode jQuery est appropriée ?",
+      "qcm": [
+        {
+          "id": 91,
+          "text": "$('table tbody').prepend('<tr><td>New</td></tr>')",
+          "correct": true
+        },
+        {
+          "id": 92,
+          "text": "$('table tbody').append('<tr><td>New</td></tr>')",
+          "correct": false
+        },
+        {
+          "id": 93,
+          "text": "$('table tbody').before('<tr><td>New</td></tr>')",
+          "correct": false
+        },
+        {
+          "id": 94,
+          "text": "$('table tbody').after('<tr><td>New</td></tr>')",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Vous voulez supprimer tous les handlers attachés à un élément pour un événement précis sans affecter d’autres événements. Quelle méthode utiliser ?",
+      "qcm": [
+        { "id": 101, "text": "$('#element').off('click')", "correct": true },
+        { "id": 102, "text": "$('#element').unbind()", "correct": false },
+        {
+          "id": 103,
+          "text": "$('#element').removeEvent('click')",
+          "correct": false
+        },
+        {
+          "id": 104,
+          "text": "$('#element').on('click', null)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Vous voulez déclencher un événement personnalisé `myEvent` sur un élément et passer des données. Quelle syntaxe est correcte ?",
+      "qcm": [
+        {
+          "id": 111,
+          "text": "$('#elem').trigger('myEvent', {foo: 'bar'})",
+          "correct": true
+        },
+        {
+          "id": 112,
+          "text": "$('#elem').dispatchEvent('myEvent', {foo: 'bar'})",
+          "correct": false
+        },
+        {
+          "id": 113,
+          "text": "$('#elem').emit('myEvent', {foo: 'bar'})",
+          "correct": false
+        },
+        {
+          "id": 114,
+          "text": "$('#elem').fire('myEvent', {foo: 'bar'})",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Vous voulez récupérer la position d’un élément par rapport au document (top et left). Quelle méthode jQuery utiliser ?",
+      "qcm": [
+        { "id": 121, "text": "$('#elem').offset()", "correct": true },
+        { "id": 122, "text": "$('#elem').position()", "correct": false },
+        { "id": 123, "text": "$('#elem').scrollTop()", "correct": false },
+        { "id": 124, "text": "$('#elem').css('top')", "correct": false }
+      ]
+    },
+    {
+      "id": 13,
+      "question": "Vous voulez récupérer tous les éléments suivants d’un `<li>` dans une liste. Quelle méthode jQuery utiliser ?",
+      "qcm": [
+        { "id": 131, "text": "$('li.current').nextAll()", "correct": true },
+        { "id": 132, "text": "$('li.current').siblings()", "correct": false },
+        { "id": 133, "text": "$('li.current').find('li')", "correct": false },
+        { "id": 134, "text": "$('li.current').children()", "correct": false }
+      ]
+    },
+    {
+      "id": 14,
+      "question": "Vous voulez déclencher un événement `click` sur tous les éléments `.btn` de façon différée de 1 seconde. Quelle syntaxe est correcte ?",
+      "qcm": [
+        {
+          "id": 141,
+          "text": "setTimeout(() => $('.btn').click(), 1000)",
+          "correct": true
+        },
+        {
+          "id": 142,
+          "text": "$('.btn').delay(1000).click()",
+          "correct": false
+        },
+        {
+          "id": 143,
+          "text": "$('.btn').animate({click: true}, 1000)",
+          "correct": false
+        },
+        {
+          "id": 144,
+          "text": "$('.btn').trigger('click', 1000)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Vous voulez stocker un objet JavaScript sur un élément DOM sans polluer les attributs HTML. Quelle méthode jQuery utiliser ?",
+      "qcm": [
+        {
+          "id": 151,
+          "text": "$('#elem').data('key', {foo: 'bar'})",
+          "correct": true
+        },
+        {
+          "id": 152,
+          "text": "$('#elem').attr('data-key', {foo: 'bar'})",
+          "correct": false
+        },
+        {
+          "id": 153,
+          "text": "$('#elem').dataset.key = {foo: 'bar'}",
+          "correct": false
+        },
+        {
+          "id": 154,
+          "text": "$('#elem').prop('key', {foo: 'bar'})",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "question": "Vous voulez récupérer la largeur totale d’un élément incluant padding et bordures, mais pas la marge. Quelle méthode jQuery utiliser ?",
+      "qcm": [
+        { "id": 161, "text": "$('#elem').outerWidth()", "correct": true },
+        { "id": 162, "text": "$('#elem').width()", "correct": false },
+        { "id": 163, "text": "$('#elem').innerWidth()", "correct": false },
+        { "id": 164, "text": "$('#elem').outerWidth(true)", "correct": false }
+      ]
+    },
+    {
+      "id": 17,
+      "question": "Vous voulez exécuter un code lorsque toutes les images d’un conteneur sont chargées. Quelle approche jQuery est correcte ?",
+      "qcm": [
+        {
+          "id": 171,
+          "text": "$('#container img').on('load', function() { ... })",
+          "correct": true
+        },
+        {
+          "id": 172,
+          "text": "$('#container img').ready(function() { ... })",
+          "correct": false
+        },
+        {
+          "id": 173,
+          "text": "$('#container img').each(function() { ... })",
+          "correct": false
+        },
+        {
+          "id": 174,
+          "text": "$('#container img').complete(function() { ... })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "question": "Vous voulez parcourir un tableau jQuery et exécuter une fonction pour chaque élément avec index et valeur. Quelle méthode est adaptée ?",
+      "qcm": [
+        {
+          "id": 181,
+          "text": "$('.items').each(function(index, el) { ... })",
+          "correct": true
+        },
+        {
+          "id": 182,
+          "text": "$('.items').map(function() { ... })",
+          "correct": false
+        },
+        {
+          "id": 183,
+          "text": "$('.items').forEach(function(el, i) { ... })",
+          "correct": false
+        },
+        {
+          "id": 184,
+          "text": "$('.items').each(function(el, index) { ... })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "question": "Vous voulez cloner un élément jQuery et conserver tous ses événements et données attachées. Quelle méthode utiliser ?",
+      "qcm": [
+        { "id": 211, "text": "$('#elem').clone(true)", "correct": true },
+        { "id": 212, "text": "$('#elem').clone()", "correct": false },
+        { "id": 213, "text": "$('#elem').copy(true)", "correct": false },
+        { "id": 214, "text": "$('#elem').duplicate(true)", "correct": false }
+      ]
+    },
+    {
+      "id": 22,
+      "question": "Vous voulez effectuer une animation en file d’attente et ajouter une fonction callback pour chaque étape. Quelle méthode jQuery est la plus appropriée ?",
+      "qcm": [
+        {
+          "id": 221,
+          "text": "$('#elem').queue(function(next){ $(this).fadeIn(500); next(); })",
+          "correct": true
+        },
+        {
+          "id": 222,
+          "text": "$('#elem').animate({opacity:1},500,function(){})",
+          "correct": false
+        },
+        {
+          "id": 223,
+          "text": "$('#elem').on('animate', function(){})",
+          "correct": false
+        },
+        {
+          "id": 224,
+          "text": "$('#elem').delay(500).animate()",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "question": "Vous voulez filtrer un ensemble d’éléments jQuery en fonction d’un attribut `data-role`. Quelle méthode est correcte ?",
+      "qcm": [
+        {
+          "id": 231,
+          "text": "$('.items').filter('[data-role=\"admin\"]')",
+          "correct": true
+        },
+        {
+          "id": 232,
+          "text": "$('.items').find('[data-role=\"admin\"]')",
+          "correct": false
+        },
+        {
+          "id": 233,
+          "text": "$('.items').select('[data-role=\"admin\"]')",
+          "correct": false
+        },
+        {
+          "id": 234,
+          "text": "$('.items').has('[data-role=\"admin\"]')",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "question": "Vous voulez détecter si un élément est actuellement visible dans la page. Quelle méthode jQuery utiliser ?",
+      "qcm": [
+        { "id": 241, "text": "$('#elem').is(':visible')", "correct": true },
+        { "id": 242, "text": "$('#elem').visible()", "correct": false },
+        { "id": 243, "text": "$('#elem').show()", "correct": false },
+        {
+          "id": 244,
+          "text": "$('#elem').css('display') == 'block'",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "question": "Vous voulez récupérer tous les éléments `<li>` qui contiennent exactement le texte 'Admin'. Quelle méthode jQuery est correcte ?",
+      "qcm": [
+        {
+          "id": 251,
+          "text": "$('li').filter(function() { return $(this).text() === 'Admin'; })",
+          "correct": true
+        },
+        { "id": 252, "text": "$('li:contains(\"Admin\")')", "correct": false },
+        { "id": 253, "text": "$('li').find('Admin')", "correct": false },
+        { "id": 254, "text": "$('li').text('Admin')", "correct": false }
+      ]
+    },
+    {
+      "id": 26,
+      "question": "Vous voulez animer la largeur d’un élément avec une fonction de rappel après l’animation, mais uniquement si l’élément est visible. Quelle combinaison est correcte ?",
+      "qcm": [
+        {
+          "id": 261,
+          "text": "if ($('#elem').is(':visible')) { $('#elem').animate({width:'200px'}, 500, function(){}) }",
+          "correct": true
+        },
+        {
+          "id": 262,
+          "text": "$('#elem:visible').animate({width:'200px'},500)",
+          "correct": false
+        },
+        {
+          "id": 263,
+          "text": "$('#elem').css('width','200px').callback(function(){})",
+          "correct": false
+        },
+        {
+          "id": 264,
+          "text": "$('#elem').animateIfVisible({width:'200px'})",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "question": "Vous voulez exécuter une fonction lorsque toutes les animations en file d’attente sont terminées sur un élément. Quelle méthode jQuery est correcte ?",
+      "qcm": [
+        {
+          "id": 271,
+          "text": "$('#elem').promise().done(function(){ console.log('All animations complete'); })",
+          "correct": true
+        },
+        {
+          "id": 272,
+          "text": "$('#elem').queue().done(function(){})",
+          "correct": false
+        },
+        {
+          "id": 273,
+          "text": "$('#elem').animate().done(function(){})",
+          "correct": false
+        },
+        {
+          "id": 274,
+          "text": "$('#elem').finish().callback(function(){})",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "question": "Vous voulez supprimer tous les éléments enfants mais conserver les événements attachés à l’élément parent. Quelle méthode jQuery est correcte ?",
+      "qcm": [
+        { "id": 281, "text": "$('#parent').empty()", "correct": true },
+        { "id": 282, "text": "$('#parent').remove()", "correct": false },
+        { "id": 283, "text": "$('#parent').detach()", "correct": false },
+        { "id": 284, "text": "$('#parent').children().off()", "correct": false }
+      ]
+    },
+    {
+      "id": 29,
+      "question": "Vous voulez détecter quand un utilisateur quitte le champ `<input>` et récupérer sa valeur. Quelle méthode jQuery est correcte ?",
+      "qcm": [
+        {
+          "id": 291,
+          "text": "$('#input').blur(function() { console.log($(this).val()); })",
+          "correct": true
+        },
+        {
+          "id": 292,
+          "text": "$('#input').change(function() { console.log($(this).val()); })",
+          "correct": false
+        },
+        {
+          "id": 293,
+          "text": "$('#input').focusout(function() { console.log($(this).val()); })",
+          "correct": false
+        },
+        {
+          "id": 294,
+          "text": "$('#input').on('exit', function() { console.log($(this).val()); })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "question": "Vous voulez exécuter un code uniquement sur le premier élément correspondant à la sélection jQuery. Quelle méthode est correcte ?",
+      "qcm": [
+        {
+          "id": 301,
+          "text": "$('.items').first().doSomething()",
+          "correct": true
+        },
+        {
+          "id": 302,
+          "text": "$('.items:eq(0)').doSomething()",
+          "correct": false
+        },
+        {
+          "id": 303,
+          "text": "$('.items').eq(1).doSomething()",
+          "correct": false
+        },
+        {
+          "id": 304,
+          "text": "$('.items').only().doSomething()",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "question": "Vous voulez récupérer le contenu HTML brut d’un élément et ajouter du texte sans supprimer le HTML existant. Quelle combinaison est correcte ?",
+      "qcm": [
+        {
+          "id": 311,
+          "text": "$('#elem').html($('#elem').html() + ' Texte ajouté')",
+          "correct": true
+        },
+        {
+          "id": 312,
+          "text": "$('#elem').append(' Texte ajouté')",
+          "correct": false
+        },
+        {
+          "id": 313,
+          "text": "$('#elem').text($('#elem').text() + ' Texte ajouté')",
+          "correct": false
+        },
+        {
+          "id": 314,
+          "text": "$('#elem').prepend(' Texte ajouté')",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "question": "Vous voulez ajouter un événement `mouseenter` qui change la couleur de fond d’un élément et le restaure au `mouseleave`. Quelle approche est correcte ?",
+      "qcm": [
+        {
+          "id": 321,
+          "text": "$('#elem').hover(function() { $(this).css('background','red'); }, function() { $(this).css('background',''); })",
+          "correct": true
+        },
+        {
+          "id": 322,
+          "text": "$('#elem').on('hover', function() { ... })",
+          "correct": false
+        },
+        {
+          "id": 323,
+          "text": "$('#elem').mouseenter(function() { $(this).css('background','red'); }).mouseleave(function() { $(this).css('background',''); })",
+          "correct": false
+        },
+        {
+          "id": 324,
+          "text": "$('#elem').hover(function() { ... }).mouseleave(function(){ ... })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "question": "Vous voulez récupérer tous les éléments qui ont un certain attribut `data-active` défini, quelle méthode jQuery est correcte ?",
+      "qcm": [
+        { "id": 331, "text": "$('[data-active]')", "correct": true },
+        {
+          "id": 332,
+          "text": "$('.items[data-active=true]')",
+          "correct": false
+        },
+        {
+          "id": 333,
+          "text": "$('.items').hasAttr('data-active')",
+          "correct": false
+        },
+        {
+          "id": 334,
+          "text": "$('.items').filterAttr('data-active')",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "question": "Vous voulez exécuter une fonction après que le DOM est complètement chargé, sans attendre les images. Quelle méthode jQuery est correcte ?",
+      "qcm": [
+        {
+          "id": 341,
+          "text": "$(document).ready(function() { ... })",
+          "correct": true
+        },
+        {
+          "id": 342,
+          "text": "$(window).load(function() { ... })",
+          "correct": false
+        },
+        {
+          "id": 343,
+          "text": "$('#elem').ready(function() { ... })",
+          "correct": false
+        },
+        {
+          "id": 344,
+          "text": "$(document).on('load', function(){ ... })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "question": "Vous voulez effectuer une animation d’opacité et exécuter un callback seulement après toutes les animations d’un élément et de ses enfants. Quelle méthode jQuery est appropriée ?",
+      "qcm": [
+        {
+          "id": 351,
+          "text": "$('#elem').children().addBack().promise().done(function(){ ... })",
+          "correct": true
+        },
+        {
+          "id": 352,
+          "text": "$('#elem').animate({opacity:1},500,function(){ ... })",
+          "correct": false
+        },
+        {
+          "id": 353,
+          "text": "$('#elem').queue().done(function(){ ... })",
+          "correct": false
+        },
+        {
+          "id": 354,
+          "text": "$('#elem').fadeTo('slow',1,function(){ ... })",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "question": "Vous voulez récupérer le parent immédiat d’un élément et ajouter une classe. Quelle méthode jQuery est correcte ?",
+      "qcm": [
+        {
+          "id": 361,
+          "text": "$('#elem').parent().addClass('new-class')",
+          "correct": true
+        },
+        {
+          "id": 362,
+          "text": "$('#elem').parents().addClass('new-class')",
+          "correct": false
+        },
+        {
+          "id": 363,
+          "text": "$('#elem').closest('div').addClass('new-class')",
+          "correct": false
+        },
+        {
+          "id": 364,
+          "text": "$('#elem').ancestor().addClass('new-class')",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "question": "Vous voulez parcourir tous les éléments sélectionnés et modifier un attribut basé sur l’index. Quelle méthode jQuery est correcte ?",
+      "qcm": [
+        {
+          "id": 371,
+          "text": "$('.items').each(function(index, el) { $(el).attr('data-index', index); })",
+          "correct": true
+        },
+        {
+          "id": 372,
+          "text": "$('.items').map(function(i, el) { $(el).attr('data-index', i); })",
+          "correct": false
+        },
+        {
+          "id": 373,
+          "text": "$('.items').forEach(function(el,i){ $(el).attr('data-index', i); })",
+          "correct": false
+        },
+        {
+          "id": 374,
+          "text": "$('.items').attr('data-index', i)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "question": "Vous voulez supprimer un attribut spécifique de tous les éléments sélectionnés. Quelle méthode jQuery est correcte ?",
+      "qcm": [
+        {
+          "id": 381,
+          "text": "$('.items').removeAttr('data-temp')",
+          "correct": true
+        },
+        {
+          "id": 382,
+          "text": "$('.items').attr('data-temp', null)",
+          "correct": false
+        },
+        {
+          "id": 383,
+          "text": "$('.items').deleteAttr('data-temp')",
+          "correct": false
+        },
+        {
+          "id": 384,
+          "text": "$('.items').unsetAttr('data-temp')",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "question": "Vous voulez obtenir tous les éléments `<li>` qui ne contiennent pas une classe `active`. Quelle syntaxe est correcte ?",
+      "qcm": [
+        { "id": 391, "text": "$('li').not('.active')", "correct": true },
+        {
+          "id": 392,
+          "text": "$('li').filter(':not(.active)')",
+          "correct": false
+        },
+        { "id": 393, "text": "$('li:not(.active)')", "correct": false },
+        { "id": 394, "text": "$('li').exclude('.active')", "correct": false }
+      ]
+    },
+    {
+      "id": 40,
+      "question": "Vous voulez exécuter un callback après avoir ajouté plusieurs animations sur plusieurs éléments et que toutes soient terminées. Quelle méthode est correcte ?",
+      "qcm": [
+        {
+          "id": 401,
+          "text": "$('.items').promise().done(function(){ console.log('All done'); })",
+          "correct": true
+        },
+        {
+          "id": 402,
+          "text": "$('.items').queue(function(next){ ... })",
+          "correct": false
+        },
+        {
+          "id": 403,
+          "text": "$('.items').animate(...).done(function(){ ... })",
+          "correct": false
+        },
+        {
+          "id": 404,
+          "text": "$('.items').finish().callback(function(){ ... })",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

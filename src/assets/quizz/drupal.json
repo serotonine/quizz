@@ -1,0 +1,2867 @@
+{
+  "quizz": [
+    {
+      "id": 1,
+      "question": "Which tool is essential for managing and executing Drupal commands?",
+      "qcm": [
+        { "id": 11, "text": "GitHub Desktop", "correct": false },
+        { "id": 12, "text": "Drush", "correct": true },
+        { "id": 13, "text": "npm", "correct": false },
+        { "id": 14, "text": "Gulp", "correct": false }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which concept is fundamental to mobile-first front-end development in Drupal?",
+      "qcm": [
+        { "id": 21, "text": "CSS float", "correct": false },
+        { "id": 22, "text": "Responsive design", "correct": true },
+        { "id": 23, "text": "jQuery UI", "correct": false },
+        { "id": 24, "text": "Polyfills", "correct": false }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "What is the recommended way to create a custom theme in Drupal?",
+      "qcm": [
+        { "id": 31, "text": "Modify a core theme directly", "correct": false },
+        {
+          "id": 32,
+          "text": "Create a sub-theme of a base theme",
+          "correct": true
+        },
+        { "id": 33, "text": "Use only contributed modules", "correct": false },
+        { "id": 34, "text": "Copy all files of a base theme", "correct": false }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Which concept is used to define new regions in a Drupal theme?",
+      "qcm": [
+        { "id": 41, "text": "Twig suggestions", "correct": false },
+        { "id": 42, "text": "Theme regions", "correct": true },
+        { "id": 43, "text": "Preprocess functions", "correct": false },
+        { "id": 44, "text": "Library overrides", "correct": false }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Which template engine is used by Drupal's front end?",
+      "qcm": [
+        { "id": 51, "text": "Smarty", "correct": false },
+        { "id": 52, "text": "Handlebars", "correct": false },
+        { "id": 53, "text": "Twig", "correct": true },
+        { "id": 54, "text": "Mustache", "correct": false }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Where should you modify variables before rendering in a template?",
+      "qcm": [
+        { "id": 61, "text": ".css files", "correct": false },
+        { "id": 62, "text": ".js files", "correct": false },
+        { "id": 63, "text": "hook_preprocess_* functions", "correct": true },
+        { "id": 64, "text": "theme.debug.yml", "correct": false }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "What is the name for choosing template files based on context (e.g., node type)?",
+      "qcm": [
+        { "id": 71, "text": "Library overrides", "correct": false },
+        { "id": 72, "text": "Template suggestions", "correct": true },
+        { "id": 73, "text": "Theme inheritance", "correct": false },
+        { "id": 74, "text": "Block placement", "correct": false }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Which module allows you to create custom lists and displays on the front end?",
+      "qcm": [
+        { "id": 81, "text": "Panels", "correct": false },
+        { "id": 82, "text": "Display Suite", "correct": false },
+        { "id": 83, "text": "Views", "correct": true },
+        { "id": 84, "text": "Pathauto", "correct": false }
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Which system lets you serve different image sources based on breakpoints?",
+      "qcm": [
+        { "id": 91, "text": "Image styles", "correct": false },
+        { "id": 92, "text": "Responsive Image module", "correct": true },
+        { "id": 93, "text": "Media module", "correct": false },
+        { "id": 94, "text": "Field formatter", "correct": false }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Which exam domain has the smallest weight in Acquia Front-End Specialist certification?",
+      "qcm": [
+        { "id": 101, "text": "Site Building", "correct": false },
+        { "id": 102, "text": "Templating", "correct": false },
+        { "id": 103, "text": "Performance", "correct": true },
+        { "id": 104, "text": "Fundamental Concepts", "correct": false }
+      ]
+    },
+
+    {
+      "id": 11,
+      "question": "Which practice improves front-end performance in Drupal?",
+      "qcm": [
+        { "id": 111, "text": "Disable CSS/JS aggregation", "correct": false },
+        { "id": 112, "text": "Enable CSS/JS aggregation", "correct": true },
+        {
+          "id": 113,
+          "text": "Add multiple global libraries",
+          "correct": false
+        },
+        {
+          "id": 114,
+          "text": "Load all JS without conditions",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Which CLI tool is crucial for speeding up theming tasks in Drupal?",
+      "qcm": [
+        { "id": 121, "text": "Composer", "correct": false },
+        { "id": 122, "text": "Drush", "correct": true },
+        { "id": 123, "text": "npm", "correct": false },
+        { "id": 124, "text": "Grunt", "correct": false }
+      ]
+    },
+    {
+      "id": 13,
+      "question": "Why should you follow Drupal coding standards?",
+      "qcm": [
+        { "id": 131, "text": "To style pages automatically", "correct": false },
+        {
+          "id": 132,
+          "text": "To ensure readability and community integration",
+          "correct": true
+        },
+        { "id": 133, "text": "To generate OCR", "correct": false },
+        { "id": 134, "text": "To reduce line count", "correct": false }
+      ]
+    },
+    {
+      "id": 14,
+      "question": "Where would you use a sub-theme?",
+      "qcm": [
+        {
+          "id": 141,
+          "text": "To override a base theme without modifying it",
+          "correct": true
+        },
+        {
+          "id": 142,
+          "text": "To avoid using Twig templates",
+          "correct": false
+        },
+        {
+          "id": 143,
+          "text": "To disable contributed modules",
+          "correct": false
+        },
+        { "id": 144, "text": "To simplify YAML", "correct": false }
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Which is NOT a key concept covered in the certification?",
+      "qcm": [
+        { "id": 151, "text": "HTML/CSS", "correct": false },
+        { "id": 152, "text": "Git version control", "correct": false },
+        { "id": 153, "text": "Drupal behaviors (JS)", "correct": false },
+        { "id": 154, "text": "Machine learning templates", "correct": true }
+      ]
+    },
+    {
+      "id": 16,
+      "question": "What format do most certification questions take?",
+      "qcm": [
+        { "id": 161, "text": "Free text input", "correct": false },
+        {
+          "id": 162,
+          "text": "Scenario-based multiple choice or multiple response",
+          "correct": true
+        },
+        { "id": 163, "text": "Drag and drop", "correct": false },
+        { "id": 164, "text": "True/False only", "correct": false }
+      ]
+    },
+    {
+      "id": 17,
+      "question": "What percentage of the exam is focused on Theming Concepts?",
+      "qcm": [
+        { "id": 171, "text": "10%", "correct": false },
+        { "id": 172, "text": "25%", "correct": true },
+        { "id": 173, "text": "30%", "correct": false },
+        { "id": 174, "text": "50%", "correct": false }
+      ]
+    },
+    {
+      "id": 18,
+      "question": "Which domain is the largest portion of the exam?",
+      "qcm": [
+        { "id": 181, "text": "Fundamental Web Concepts", "correct": false },
+        { "id": 182, "text": "Backend Coding", "correct": false },
+        { "id": 183, "text": "Site Building", "correct": true },
+        { "id": 184, "text": "Security", "correct": false }
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Which language is used for theming templates in Drupal?",
+      "qcm": [
+        { "id": 191, "text": "PHP only", "correct": false },
+        { "id": 192, "text": "Vue.js", "correct": false },
+        { "id": 193, "text": "Twig", "correct": true },
+        { "id": 194, "text": "React", "correct": false }
+      ]
+    },
+    {
+      "id": 20,
+      "question": "What does 'Responsive design' mean in the context of Drupal?",
+      "qcm": [
+        { "id": 201, "text": "Angular-only themes", "correct": false },
+        {
+          "id": 202,
+          "text": "Adapting layouts to different screens using media queries",
+          "correct": true
+        },
+        { "id": 203, "text": "Client-side data storage", "correct": false },
+        { "id": 204, "text": "Automatic HTTP redirects", "correct": false }
+      ]
+    },
+    {
+      "id": 21,
+      "question": "In Drupal theming, what is the primary purpose of the libraries.yml file?",
+      "qcm": [
+        { "id": 211, "text": "To register Twig templates", "correct": false },
+        {
+          "id": 212,
+          "text": "To attach CSS and JS assets to themes or modules",
+          "correct": true
+        },
+        {
+          "id": 213,
+          "text": "To define custom PHP functions",
+          "correct": false
+        },
+        { "id": 214, "text": "To store site configuration", "correct": false }
+      ]
+    },
+    {
+      "id": 22,
+      "question": "How do you attach a library to a specific Twig template without altering global settings?",
+      "qcm": [
+        { "id": 221, "text": "Using hook_theme()", "correct": false },
+        {
+          "id": 222,
+          "text": "By adding {{ attach_library() }} in the template",
+          "correct": true
+        },
+        {
+          "id": 223,
+          "text": "Through Drupal console commands",
+          "correct": false
+        },
+        { "id": 224, "text": "By editing core.theme.yml", "correct": false }
+      ]
+    },
+    {
+      "id": 23,
+      "question": "What is the correct order of asset loading in Drupal when a library depends on another?",
+      "qcm": [
+        {
+          "id": 231,
+          "text": "Dependent library loads first",
+          "correct": false
+        },
+        {
+          "id": 232,
+          "text": "Parent library loads first, then dependent library",
+          "correct": true
+        },
+        {
+          "id": 233,
+          "text": "Alphabetical order of library names",
+          "correct": false
+        },
+        { "id": 234, "text": "No guaranteed order", "correct": false }
+      ]
+    },
+    {
+      "id": 24,
+      "question": "Which preprocess hook is used to alter variables for a page template?",
+      "qcm": [
+        { "id": 241, "text": "hook_preprocess_node()", "correct": false },
+        { "id": 242, "text": "hook_preprocess_page()", "correct": true },
+        { "id": 243, "text": "hook_preprocess_block()", "correct": false },
+        { "id": 244, "text": "hook_preprocess_html()", "correct": false }
+      ]
+    },
+    {
+      "id": 25,
+      "question": "What is the purpose of the '#attached' property in render arrays?",
+      "qcm": [
+        { "id": 251, "text": "To attach caching metadata", "correct": false },
+        {
+          "id": 252,
+          "text": "To attach libraries or assets to specific elements",
+          "correct": true
+        },
+        {
+          "id": 253,
+          "text": "To attach menu links to a page",
+          "correct": false
+        },
+        {
+          "id": 254,
+          "text": "To attach translations to strings",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "question": "Which Drupal function is best for rendering a theme suggestion dynamically?",
+      "qcm": [
+        { "id": 261, "text": "theme_suggestions_HOOK()", "correct": true },
+        { "id": 262, "text": "hook_theme()", "correct": false },
+        { "id": 263, "text": "template_preprocess()", "correct": false },
+        { "id": 264, "text": "drupal_render()", "correct": false }
+      ]
+    },
+    {
+      "id": 27,
+      "question": "What happens if two modules define the same Twig template suggestion?",
+      "qcm": [
+        { "id": 271, "text": "Drupal merges both templates", "correct": false },
+        {
+          "id": 272,
+          "text": "The template with higher theme registry weight takes precedence",
+          "correct": true
+        },
+        {
+          "id": 273,
+          "text": "Both templates render side by side",
+          "correct": false
+        },
+        { "id": 274, "text": "Drupal throws an error", "correct": false }
+      ]
+    },
+    {
+      "id": 28,
+      "question": "How can you debug which template file Drupal is using?",
+      "qcm": [
+        {
+          "id": 281,
+          "text": "Enable Twig debug mode in services.yml",
+          "correct": true
+        },
+        { "id": 282, "text": "Use drupal_debug() function", "correct": false },
+        { "id": 283, "text": "Enable Views UI", "correct": false },
+        { "id": 284, "text": "Use the Pathauto module", "correct": false }
+      ]
+    },
+    {
+      "id": 29,
+      "question": "What is the difference between a base theme and a parent theme?",
+      "qcm": [
+        {
+          "id": 291,
+          "text": "They are identical concepts in Drupal",
+          "correct": true
+        },
+        {
+          "id": 292,
+          "text": "Base themes cannot have libraries",
+          "correct": false
+        },
+        {
+          "id": 293,
+          "text": "Parent themes can’t be overridden",
+          "correct": false
+        },
+        {
+          "id": 294,
+          "text": "Base themes only exist in core",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "question": "When overriding a Twig template, where should you place the new file?",
+      "qcm": [
+        { "id": 301, "text": "In the /core directory", "correct": false },
+        {
+          "id": 302,
+          "text": "In the custom theme’s templates folder",
+          "correct": true
+        },
+        { "id": 303, "text": "In the /modules directory", "correct": false },
+        { "id": 304, "text": "In the vendor folder", "correct": false }
+      ]
+    },
+    {
+      "id": 31,
+      "question": "What is the correct way to override a CSS file from a base theme?",
+      "qcm": [
+        {
+          "id": 311,
+          "text": "Directly edit the base theme CSS",
+          "correct": false
+        },
+        {
+          "id": 312,
+          "text": "Use libraries-override in the sub-theme .info.yml file",
+          "correct": true
+        },
+        {
+          "id": 313,
+          "text": "Use !important in all selectors",
+          "correct": false
+        },
+        {
+          "id": 314,
+          "text": "Clear cache repeatedly until it works",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "question": "Which Drupal feature lets you manage CSS/JS per component instead of globally?",
+      "qcm": [
+        { "id": 321, "text": "Twig templates", "correct": false },
+        { "id": 322, "text": "Theme settings", "correct": false },
+        { "id": 323, "text": "Asset libraries", "correct": true },
+        { "id": 324, "text": "YAML routing", "correct": false }
+      ]
+    },
+    {
+      "id": 33,
+      "question": "What is the best way to ensure a custom theme is using secure and updated dependencies?",
+      "qcm": [
+        { "id": 331, "text": "Manually download files", "correct": false },
+        {
+          "id": 332,
+          "text": "Use Composer to manage dependencies",
+          "correct": true
+        },
+        {
+          "id": 333,
+          "text": "Commit all libraries into Git",
+          "correct": false
+        },
+        {
+          "id": 334,
+          "text": "Rely on CDN without version checks",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "question": "Which function provides a render array rather than raw HTML?",
+      "qcm": [
+        { "id": 341, "text": "drupal_render()", "correct": true },
+        { "id": 342, "text": "print()", "correct": false },
+        { "id": 343, "text": "echo()", "correct": false },
+        { "id": 344, "text": "t()", "correct": false }
+      ]
+    },
+    {
+      "id": 35,
+      "question": "When creating breakpoints for responsive images, where are they defined?",
+      "qcm": [
+        { "id": 351, "text": "theme.breakpoints.yml", "correct": true },
+        { "id": 352, "text": "template.php", "correct": false },
+        { "id": 353, "text": "services.yml", "correct": false },
+        { "id": 354, "text": "settings.php", "correct": false }
+      ]
+    },
+    {
+      "id": 36,
+      "question": "What is the recommended approach to add conditional classes in Twig templates?",
+      "qcm": [
+        {
+          "id": 361,
+          "text": "Write PHP directly inside Twig",
+          "correct": false
+        },
+        {
+          "id": 362,
+          "text": "Use the attributes.addClass() method",
+          "correct": true
+        },
+        { "id": 363, "text": "Use inline CSS styles", "correct": false },
+        { "id": 364, "text": "Use preprocess functions only", "correct": false }
+      ]
+    },
+    {
+      "id": 37,
+      "question": "Which caching layer affects front-end theming changes the most during development?",
+      "qcm": [
+        { "id": 371, "text": "Render cache", "correct": true },
+        { "id": 372, "text": "Database cache", "correct": false },
+        { "id": 373, "text": "Static cache", "correct": false },
+        { "id": 374, "text": "Opcode cache", "correct": false }
+      ]
+    },
+    {
+      "id": 38,
+      "question": "What is the correct way to declare a theme’s base theme in its .info.yml?",
+      "qcm": [
+        { "id": 381, "text": "base: my_theme", "correct": false },
+        { "id": 382, "text": "base theme: my_theme", "correct": true },
+        { "id": 383, "text": "theme_inherit: my_theme", "correct": false },
+        { "id": 384, "text": "parent_theme: my_theme", "correct": false }
+      ]
+    },
+    {
+      "id": 39,
+      "question": "What is the difference between hook_theme() and template file discovery?",
+      "qcm": [
+        {
+          "id": 391,
+          "text": "hook_theme() registers custom theme hooks manually",
+          "correct": true
+        },
+        {
+          "id": 392,
+          "text": "Template discovery replaces PHP entirely",
+          "correct": false
+        },
+        {
+          "id": 393,
+          "text": "hook_theme() only works for modules",
+          "correct": false
+        },
+        {
+          "id": 394,
+          "text": "There is no difference; they do the same thing",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "question": "Which tool is best to verify Drupal coding standards automatically?",
+      "qcm": [
+        { "id": 401, "text": "Drush cache rebuild", "correct": false },
+        {
+          "id": 402,
+          "text": "PHP_CodeSniffer with Drupal coding standard",
+          "correct": true
+        },
+        { "id": 403, "text": "Twig debug mode", "correct": false },
+        { "id": 404, "text": "Views UI", "correct": false }
+      ]
+    },
+    {
+      "id": 41,
+      "question": "Which Twig filter in Drupal is used to ensure variables are safe for HTML output?",
+      "qcm": [
+        { "id": 411, "text": "|escape", "correct": true },
+        { "id": 412, "text": "|clean", "correct": false },
+        { "id": 413, "text": "|sanitize", "correct": false },
+        { "id": 414, "text": "|safe", "correct": false }
+      ]
+    },
+    {
+      "id": 42,
+      "question": "What is the correct way to print a variable without HTML escaping in Twig?",
+      "qcm": [
+        { "id": 421, "text": "{{ variable|raw }}", "correct": true },
+        { "id": 422, "text": "{{ variable|safe }}", "correct": false },
+        { "id": 423, "text": "{{ variable|unescape }}", "correct": false },
+        { "id": 424, "text": "{{ variable|html }}", "correct": false }
+      ]
+    },
+    {
+      "id": 43,
+      "question": "How can you conditionally render a block of HTML in Twig?",
+      "qcm": [
+        {
+          "id": 431,
+          "text": "{% if condition %}...{% endif %}",
+          "correct": true
+        },
+        {
+          "id": 432,
+          "text": "{{ if condition }}...{{ endif }}",
+          "correct": false
+        },
+        { "id": 433, "text": "#if(){};", "correct": false },
+        { "id": 434, "text": "<php if() ?>", "correct": false }
+      ]
+    },
+    {
+      "id": 44,
+      "question": "What does the 'attributes' variable represent in Drupal Twig templates?",
+      "qcm": [
+        {
+          "id": 441,
+          "text": "It contains the HTML attributes for the rendered element",
+          "correct": true
+        },
+        {
+          "id": 442,
+          "text": "It holds custom theme settings",
+          "correct": false
+        },
+        {
+          "id": 443,
+          "text": "It lists all available Twig filters",
+          "correct": false
+        },
+        {
+          "id": 444,
+          "text": "It is used for caching metadata",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "question": "Which Twig function is used to include another template?",
+      "qcm": [
+        {
+          "id": 451,
+          "text": "{% include 'template.html.twig' %}",
+          "correct": true
+        },
+        {
+          "id": 452,
+          "text": "{{ import('template.html.twig') }}",
+          "correct": false
+        },
+        {
+          "id": 453,
+          "text": "{% extend 'template.html.twig' %}",
+          "correct": false
+        },
+        { "id": 454, "text": "{# embed('template') #}", "correct": false }
+      ]
+    },
+    {
+      "id": 46,
+      "question": "What is the purpose of 'attach_library' in Twig templates?",
+      "qcm": [
+        {
+          "id": 461,
+          "text": "To add libraries conditionally at render time",
+          "correct": true
+        },
+        { "id": 462, "text": "To define new Twig filters", "correct": false },
+        { "id": 463, "text": "To override CSS globally", "correct": false },
+        {
+          "id": 464,
+          "text": "To import PHP functions into Twig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "question": "How do you merge additional CSS classes into existing attributes in Twig?",
+      "qcm": [
+        {
+          "id": 471,
+          "text": "{{ attributes.addClass('new-class') }}",
+          "correct": true
+        },
+        {
+          "id": 472,
+          "text": "{{ attributes.class('new-class') }}",
+          "correct": false
+        },
+        { "id": 473, "text": "{{ add.class('new-class') }}", "correct": false },
+        {
+          "id": 474,
+          "text": "{{ merge_class('new-class') }}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "question": "What is the main difference between 'include' and 'embed' in Twig?",
+      "qcm": [
+        {
+          "id": 481,
+          "text": "Embed allows overriding blocks inside the included template",
+          "correct": true
+        },
+        { "id": 482, "text": "Include runs PHP inside Twig", "correct": false },
+        {
+          "id": 483,
+          "text": "Include is only available in modules",
+          "correct": false
+        },
+        { "id": 484, "text": "There is no difference", "correct": false }
+      ]
+    },
+    {
+      "id": 49,
+      "question": "How do you check if a variable is defined in Twig?",
+      "qcm": [
+        { "id": 491, "text": "{% if variable is defined %}", "correct": true },
+        { "id": 492, "text": "{{ if isset(variable) }}", "correct": false },
+        { "id": 493, "text": "{% if isset(variable) %}", "correct": false },
+        { "id": 494, "text": "{{ variable ? }}", "correct": false }
+      ]
+    },
+    {
+      "id": 50,
+      "question": "Which Twig tag is used to loop through an array in Drupal templates?",
+      "qcm": [
+        { "id": 501, "text": "{% for item in items %}", "correct": true },
+        { "id": 502, "text": "{{ loop items }}", "correct": false },
+        { "id": 503, "text": "<foreach items as item>", "correct": false },
+        { "id": 504, "text": "{% each item in items %}", "correct": false }
+      ]
+    },
+    {
+      "id": 51,
+      "question": "How do you print the current loop index in Twig?",
+      "qcm": [
+        { "id": 511, "text": "{{ loop.index }}", "correct": true },
+        { "id": 512, "text": "{{ index() }}", "correct": false },
+        { "id": 513, "text": "{{ loop.counter }}", "correct": false },
+        { "id": 514, "text": "{{ key }}", "correct": false }
+      ]
+    },
+    {
+      "id": 52,
+      "question": "What is the purpose of the 'clean_class' filter in Drupal Twig?",
+      "qcm": [
+        {
+          "id": 521,
+          "text": "To ensure class names are valid by removing unsafe characters",
+          "correct": true
+        },
+        { "id": 522, "text": "To escape HTML characters", "correct": false },
+        { "id": 523, "text": "To minify CSS", "correct": false },
+        { "id": 524, "text": "To sanitize JavaScript", "correct": false }
+      ]
+    },
+    {
+      "id": 53,
+      "question": "Which variable provides the list of theme suggestions in Twig debugging?",
+      "qcm": [
+        { "id": 531, "text": "theme_hook_suggestions", "correct": true },
+        { "id": 532, "text": "theme_suggestions", "correct": false },
+        { "id": 533, "text": "template_debug", "correct": false },
+        { "id": 534, "text": "hook_suggestions", "correct": false }
+      ]
+    },
+    {
+      "id": 55,
+      "question": "Which Drupal Twig variable contains the main page content?",
+      "qcm": [
+        { "id": 551, "text": "page.content", "correct": true },
+        { "id": 552, "text": "content.page", "correct": false },
+        { "id": 553, "text": "main.page", "correct": false },
+        { "id": 554, "text": "body.page", "correct": false }
+      ]
+    },
+    {
+      "id": 56,
+      "question": "What is the best way to render a block of text only if it is not empty?",
+      "qcm": [
+        {
+          "id": 561,
+          "text": "{% if content.field_text %}{{ content.field_text }}{% endif %}",
+          "correct": true
+        },
+        {
+          "id": 562,
+          "text": "{{ content.field_text or '' }}",
+          "correct": false
+        },
+        {
+          "id": 563,
+          "text": "{{ content.field_text ?? '' }}",
+          "correct": false
+        },
+        {
+          "id": 564,
+          "text": "{{ empty(content.field_text) }}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "question": "Which Twig function is used to extend a base template?",
+      "qcm": [
+        {
+          "id": 571,
+          "text": "{% extends 'base.html.twig' %}",
+          "correct": true
+        },
+        {
+          "id": 572,
+          "text": "{% override 'base.html.twig' %}",
+          "correct": false
+        },
+        {
+          "id": 573,
+          "text": "{{ extend('base.html.twig') }}",
+          "correct": false
+        },
+        {
+          "id": 574,
+          "text": "{% blockextend 'base.html.twig' %}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "question": "What is the correct way to print a variable as JSON in Twig?",
+      "qcm": [
+        { "id": 581, "text": "{{ variable|json_encode }}", "correct": true },
+        { "id": 582, "text": "{{ variable|to_json }}", "correct": false },
+        { "id": 583, "text": "{{ json(variable) }}", "correct": false },
+        { "id": 584, "text": "{{ variable|raw_json }}", "correct": false }
+      ]
+    },
+    {
+      "id": 59,
+      "question": "Which Drupal Twig variable is commonly used to access node-specific fields?",
+      "qcm": [
+        { "id": 591, "text": "content", "correct": true },
+        { "id": 592, "text": "page", "correct": false },
+        { "id": 593, "text": "node_fields", "correct": false },
+        { "id": 594, "text": "attributes", "correct": false }
+      ]
+    },
+    {
+      "id": 60,
+      "question": "How do you comment code in Twig templates?",
+      "qcm": [
+        { "id": 601, "text": "{# This is a comment #}", "correct": true },
+        { "id": 602, "text": "<!-- This is a comment -->", "correct": false },
+        { "id": 603, "text": "// This is a comment", "correct": false },
+        { "id": 604, "text": "/* This is a comment */", "correct": false }
+      ]
+    },
+    {
+      "id": 61,
+      "question": "Which hook is used in Drupal to alter variables before they reach Twig templates?",
+      "qcm": [
+        { "id": 611, "text": "hook_preprocess_HOOK()", "correct": true },
+        { "id": 612, "text": "hook_twig_alter()", "correct": false },
+        { "id": 613, "text": "hook_theme_suggestions()", "correct": false },
+        { "id": 614, "text": "hook_render_alter()", "correct": false }
+      ]
+    },
+    {
+      "id": 62,
+      "question": "What is the primary purpose of preprocess functions in Drupal theming?",
+      "qcm": [
+        {
+          "id": 621,
+          "text": "To prepare and add variables for Twig templates",
+          "correct": true
+        },
+        {
+          "id": 622,
+          "text": "To compile Twig templates into PHP",
+          "correct": false
+        },
+        {
+          "id": 623,
+          "text": "To attach external libraries globally",
+          "correct": false
+        },
+        {
+          "id": 624,
+          "text": "To register custom Twig filters",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "question": "Which function provides default theme suggestions for nodes?",
+      "qcm": [
+        { "id": 631, "text": "template_preprocess_node()", "correct": true },
+        { "id": 632, "text": "hook_node_suggestions()", "correct": false },
+        { "id": 633, "text": "node_theme_default()", "correct": false },
+        { "id": 634, "text": "twig_node_preprocess()", "correct": false }
+      ]
+    },
+    {
+      "id": 64,
+      "question": "How can you add a custom variable to all page templates?",
+      "qcm": [
+        {
+          "id": 641,
+          "text": "Implement hook_preprocess_page()",
+          "correct": true
+        },
+        { "id": 642, "text": "Edit page.html.twig directly", "correct": false },
+        {
+          "id": 643,
+          "text": "Use attach_library in base.html.twig",
+          "correct": false
+        },
+        { "id": 644, "text": "Override the theme.yaml file", "correct": false }
+      ]
+    },
+    {
+      "id": 65,
+      "question": "What is the difference between 'theme hook suggestions' and 'preprocess functions'?",
+      "qcm": [
+        {
+          "id": 651,
+          "text": "Suggestions control which template is used, preprocess sets template variables",
+          "correct": true
+        },
+        {
+          "id": 652,
+          "text": "Suggestions are for PHP, preprocess is for Twig",
+          "correct": false
+        },
+        {
+          "id": 653,
+          "text": "Preprocess replaces template suggestions",
+          "correct": false
+        },
+        { "id": 654, "text": "They are interchangeable", "correct": false }
+      ]
+    },
+    {
+      "id": 66,
+      "question": "Which Drupal service allows adding Twig globals programmatically?",
+      "qcm": [
+        { "id": 661, "text": "twig.extension service", "correct": true },
+        { "id": 662, "text": "theme.registry service", "correct": false },
+        { "id": 663, "text": "twig.variable service", "correct": false },
+        { "id": 664, "text": "twig.loader service", "correct": false }
+      ]
+    },
+    {
+      "id": 67,
+      "question": "How do you attach a CSS/JS library to a specific template using preprocess?",
+      "qcm": [
+        {
+          "id": 671,
+          "text": "$variables['#attached']['library'][] = 'theme/library-name';",
+          "correct": true
+        },
+        {
+          "id": 672,
+          "text": "drupal_add_library('theme/library-name');",
+          "correct": false
+        },
+        {
+          "id": 673,
+          "text": "$variables['library'][] = 'theme/library-name';",
+          "correct": false
+        },
+        { "id": 674, "text": "theme_attach('library-name');", "correct": false }
+      ]
+    },
+    {
+      "id": 68,
+      "question": "Which Twig tag is best for defining reusable template blocks in base templates?",
+      "qcm": [
+        {
+          "id": 681,
+          "text": "{% block content %}{% endblock %}",
+          "correct": true
+        },
+        {
+          "id": 682,
+          "text": "{% define content %}{% enddefine %}",
+          "correct": false
+        },
+        {
+          "id": 683,
+          "text": "{% region content %}{% endregion %}",
+          "correct": false
+        },
+        {
+          "id": 684,
+          "text": "{% slot content %}{% endslot %}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "question": "What is the best way to debug available variables in a Drupal Twig template?",
+      "qcm": [
+        {
+          "id": 691,
+          "text": "{{ dump() }} with Twig debug enabled",
+          "correct": true
+        },
+        {
+          "id": 692,
+          "text": "Use PHP var_dump() directly in the Twig file",
+          "correct": false
+        },
+        {
+          "id": 693,
+          "text": "Enable theme registry rebuild",
+          "correct": false
+        },
+        { "id": 694, "text": "Inspect HTML source only", "correct": false }
+      ]
+    },
+    {
+      "id": 70,
+      "question": "Which file is required to enable Twig template debugging in Drupal?",
+      "qcm": [
+        { "id": 701, "text": "services.yml", "correct": true },
+        { "id": 702, "text": "theme.info.yml", "correct": false },
+        { "id": 703, "text": "twig.debug.yml", "correct": false },
+        { "id": 704, "text": "twig.services.yml", "correct": false }
+      ]
+    },
+    {
+      "id": 71,
+      "question": "How can you alter a field output globally without editing templates?",
+      "qcm": [
+        {
+          "id": 711,
+          "text": "Implement hook_preprocess_field()",
+          "correct": true
+        },
+        {
+          "id": 712,
+          "text": "Edit field.html.twig directly",
+          "correct": false
+        },
+        {
+          "id": 713,
+          "text": "Override the CSS class in field templates",
+          "correct": false
+        },
+        { "id": 714, "text": "Enable Twig autoescape", "correct": false }
+      ]
+    },
+    {
+      "id": 72,
+      "question": "What is the role of template_preprocess() (generic) function?",
+      "qcm": [
+        {
+          "id": 721,
+          "text": "It runs before any specific preprocess hooks to set base variables",
+          "correct": true
+        },
+        {
+          "id": 722,
+          "text": "It overrides all preprocess functions",
+          "correct": false
+        },
+        {
+          "id": 723,
+          "text": "It disables template suggestions",
+          "correct": false
+        },
+        {
+          "id": 724,
+          "text": "It only runs for custom modules",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "question": "Which theme file defines all regions available in a Drupal theme?",
+      "qcm": [
+        { "id": 731, "text": "THEME.info.yml", "correct": true },
+        { "id": 732, "text": "theme.libraries.yml", "correct": false },
+        { "id": 733, "text": "theme.settings.yml", "correct": false },
+        { "id": 734, "text": "regions.html.twig", "correct": false }
+      ]
+    },
+    {
+      "id": 74,
+      "question": "How do you create a template suggestion for a specific content type?",
+      "qcm": [
+        { "id": 741, "text": "node--CONTENTTYPE.html.twig", "correct": true },
+        {
+          "id": 742,
+          "text": "content--CONTENTTYPE.html.twig",
+          "correct": false
+        },
+        { "id": 743, "text": "page--CONTENTTYPE.html.twig", "correct": false },
+        { "id": 744, "text": "field--CONTENTTYPE.html.twig", "correct": false }
+      ]
+    },
+    {
+      "id": 75,
+      "question": "Which function alters render arrays before they are sent to Twig templates?",
+      "qcm": [
+        { "id": 751, "text": "hook_preprocess_HOOK()", "correct": false },
+        {
+          "id": 752,
+          "text": "hook_theme_suggestions_HOOK_alter()",
+          "correct": false
+        },
+        { "id": 753, "text": "hook_element_info_alter()", "correct": false },
+        { "id": 754, "text": "hook_pre_render()", "correct": true }
+      ]
+    },
+    {
+      "id": 76,
+      "question": "What is the main benefit of using build arrays over hardcoded HTML in templates?",
+      "qcm": [
+        {
+          "id": 761,
+          "text": "They are cacheable and alterable by other modules",
+          "correct": true
+        },
+        {
+          "id": 762,
+          "text": "They are easier to read for developers",
+          "correct": false
+        },
+        {
+          "id": 763,
+          "text": "They automatically compile to Twig templates",
+          "correct": false
+        },
+        {
+          "id": 764,
+          "text": "They bypass the render pipeline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "question": "How can you add a dynamic class to a template using preprocess?",
+      "qcm": [
+        {
+          "id": 771,
+          "text": "$variables['attributes']['class'][] = 'my-class';",
+          "correct": true
+        },
+        {
+          "id": 772,
+          "text": "$variables['#attributes']['addClass'] = 'my-class';",
+          "correct": false
+        },
+        { "id": 773, "text": "theme_add_class('my-class');", "correct": false },
+        {
+          "id": 774,
+          "text": "$variables['class'] = 'my-class';",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "question": "Which hook is used to modify template suggestions dynamically?",
+      "qcm": [
+        {
+          "id": 781,
+          "text": "hook_theme_suggestions_HOOK_alter()",
+          "correct": true
+        },
+        { "id": 782, "text": "hook_preprocess_alter()", "correct": false },
+        { "id": 783, "text": "hook_template_override()", "correct": false },
+        { "id": 784, "text": "hook_theme_info_alter()", "correct": false }
+      ]
+    },
+    {
+      "id": 79,
+      "question": "What is the default template used to render a block in Drupal?",
+      "qcm": [
+        { "id": 791, "text": "block.html.twig", "correct": true },
+        { "id": 792, "text": "region.html.twig", "correct": false },
+        { "id": 793, "text": "page.html.twig", "correct": false },
+        { "id": 794, "text": "block--default.html.twig", "correct": false }
+      ]
+    },
+    {
+      "id": 80,
+      "question": "How can you pass data from a module directly to a Twig template?",
+      "qcm": [
+        {
+          "id": 801,
+          "text": "Use render arrays or preprocess hooks to set template variables",
+          "correct": true
+        },
+        {
+          "id": 802,
+          "text": "Write PHP code inside Twig templates",
+          "correct": false
+        },
+        {
+          "id": 803,
+          "text": "Override twig.config in services.yml",
+          "correct": false
+        },
+        {
+          "id": 804,
+          "text": "Enable Twig inline PHP extension",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "question": "What is the primary purpose of cache contexts in Drupal render arrays?",
+      "qcm": [
+        {
+          "id": 811,
+          "text": "They define when cached output should vary",
+          "correct": true
+        },
+        {
+          "id": 812,
+          "text": "They disable Twig autoescaping",
+          "correct": false
+        },
+        {
+          "id": 813,
+          "text": "They flush the render cache on cron runs",
+          "correct": false
+        },
+        {
+          "id": 814,
+          "text": "They allow adding custom CSS to templates",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "question": "Which cache metadata key defines how long an element can be cached?",
+      "qcm": [
+        { "id": 821, "text": "#cache['max-age']", "correct": true },
+        { "id": 822, "text": "#cache['tags']", "correct": false },
+        { "id": 823, "text": "#cache['contexts']", "correct": false },
+        { "id": 824, "text": "#cache['lifespan']", "correct": false }
+      ]
+    },
+    {
+      "id": 83,
+      "question": "What is the effect of setting '#cache[\"max-age\"] = 0' in a render array?",
+      "qcm": [
+        { "id": 831, "text": "The element is never cached", "correct": true },
+        {
+          "id": 832,
+          "text": "The element is cached for 1 minute",
+          "correct": false
+        },
+        {
+          "id": 833,
+          "text": "The element is cached until manually cleared",
+          "correct": false
+        },
+        {
+          "id": 834,
+          "text": "The element is cached by the browser only",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "question": "Which hook lets you alter cacheability metadata for a render array?",
+      "qcm": [
+        { "id": 841, "text": "hook_render_alter()", "correct": true },
+        { "id": 842, "text": "hook_preprocess_HOOK()", "correct": false },
+        {
+          "id": 843,
+          "text": "hook_theme_suggestions_HOOK_alter()",
+          "correct": false
+        },
+        { "id": 844, "text": "hook_cache_alter()", "correct": false }
+      ]
+    },
+    {
+      "id": 85,
+      "question": "How do cache tags differ from cache contexts?",
+      "qcm": [
+        {
+          "id": 851,
+          "text": "Tags trigger invalidation, contexts define cache variations",
+          "correct": true
+        },
+        {
+          "id": 852,
+          "text": "Tags control max-age, contexts control expiration",
+          "correct": false
+        },
+        {
+          "id": 853,
+          "text": "Contexts clear cache manually, tags clear cache automatically",
+          "correct": false
+        },
+        { "id": 854, "text": "They are interchangeable", "correct": false }
+      ]
+    },
+    {
+      "id": 86,
+      "question": "Which service is responsible for cache invalidation in Drupal?",
+      "qcm": [
+        { "id": 861, "text": "cache_tags.invalidator", "correct": true },
+        { "id": 862, "text": "twig.loader", "correct": false },
+        { "id": 863, "text": "theme.registry", "correct": false },
+        { "id": 864, "text": "render.cache_manager", "correct": false }
+      ]
+    },
+    {
+      "id": 87,
+      "question": "What is the purpose of '#lazy_builder' in render arrays?",
+      "qcm": [
+        {
+          "id": 871,
+          "text": "It defers element rendering until later in the render pipeline",
+          "correct": true
+        },
+        {
+          "id": 872,
+          "text": "It disables caching for specific elements",
+          "correct": false
+        },
+        {
+          "id": 873,
+          "text": "It forces Twig templates to recompile",
+          "correct": false
+        },
+        {
+          "id": 874,
+          "text": "It bypasses all preprocess hooks",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "question": "Which cache metadata key is best for marking content that depends on the current user role?",
+      "qcm": [
+        {
+          "id": 881,
+          "text": "#cache['contexts'][] = 'user.roles'",
+          "correct": true
+        },
+        {
+          "id": 882,
+          "text": "#cache['tags'][] = 'user.role'",
+          "correct": false
+        },
+        { "id": 883, "text": "#cache['max-age'] = -1", "correct": false },
+        { "id": 884, "text": "#cache['permissions'] = TRUE", "correct": false }
+      ]
+    },
+    {
+      "id": 89,
+      "question": "What happens if you forget to set cacheability metadata on a custom block?",
+      "qcm": [
+        {
+          "id": 891,
+          "text": "It may cache incorrectly and display stale content",
+          "correct": true
+        },
+        {
+          "id": 892,
+          "text": "It will be automatically marked as uncacheable",
+          "correct": false
+        },
+        {
+          "id": 893,
+          "text": "Drupal will throw an error on render",
+          "correct": false
+        },
+        {
+          "id": 894,
+          "text": "The template will fail to compile",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "question": "How can you invalidate all nodes of a specific content type when updated?",
+      "qcm": [
+        {
+          "id": 901,
+          "text": "Add a cache tag like 'node_list:CONTENTTYPE'",
+          "correct": true
+        },
+        {
+          "id": 902,
+          "text": "Set max-age to 0 for all nodes",
+          "correct": false
+        },
+        { "id": 903, "text": "Use hook_preprocess_node()", "correct": false },
+        { "id": 904, "text": "Enable Twig debug mode", "correct": false }
+      ]
+    },
+    {
+      "id": 91,
+      "question": "Which service compiles Twig templates to PHP in Drupal?",
+      "qcm": [
+        { "id": 911, "text": "twig", "correct": true },
+        { "id": 912, "text": "theme.registry", "correct": false },
+        { "id": 913, "text": "cache_tags.invalidator", "correct": false },
+        { "id": 914, "text": "renderer", "correct": false }
+      ]
+    },
+    {
+      "id": 92,
+      "question": "How does '#pre_render' differ from '#lazy_builder' in render arrays?",
+      "qcm": [
+        {
+          "id": 921,
+          "text": "#pre_render runs before rendering synchronously, #lazy_builder runs later and can be lazy-loaded",
+          "correct": true
+        },
+        {
+          "id": 922,
+          "text": "#pre_render runs after Twig, #lazy_builder runs before Twig",
+          "correct": false
+        },
+        {
+          "id": 923,
+          "text": "#lazy_builder is used only for blocks, #pre_render only for nodes",
+          "correct": false
+        },
+        {
+          "id": 924,
+          "text": "They are identical in functionality",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "question": "What is the effect of adding 'contexts: [\"url.query_args\"]' to cache metadata?",
+      "qcm": [
+        {
+          "id": 931,
+          "text": "The cache will vary by URL query parameters",
+          "correct": true
+        },
+        {
+          "id": 932,
+          "text": "The cache will vary by user permissions",
+          "correct": false
+        },
+        {
+          "id": 933,
+          "text": "The cache will vary by session cookies",
+          "correct": false
+        },
+        { "id": 934, "text": "The cache will never expire", "correct": false }
+      ]
+    },
+    {
+      "id": 94,
+      "question": "Which method clears all Twig template caches in Drupal?",
+      "qcm": [
+        { "id": 941, "text": "drupal cache:rebuild", "correct": true },
+        { "id": 942, "text": "twig clear:cache", "correct": false },
+        { "id": 943, "text": "drupal theme:clear", "correct": false },
+        { "id": 944, "text": "composer dump-autoload", "correct": false }
+      ]
+    },
+    {
+      "id": 95,
+      "question": "How can you ensure a render array is completely uncacheable?",
+      "qcm": [
+        {
+          "id": 951,
+          "text": "Set '#cache' => ['max-age' => 0]",
+          "correct": true
+        },
+        { "id": 952, "text": "Do not define any template", "correct": false },
+        {
+          "id": 953,
+          "text": "Call drupal_flush_all_caches()",
+          "correct": false
+        },
+        {
+          "id": 954,
+          "text": "Use hook_theme_suggestions_HOOK_alter()",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "question": "Which cache context should you add if output varies per language?",
+      "qcm": [
+        {
+          "id": 961,
+          "text": "#cache['contexts'][] = 'languages:language_interface'",
+          "correct": true
+        },
+        {
+          "id": 962,
+          "text": "#cache['tags'][] = 'language_list'",
+          "correct": false
+        },
+        {
+          "id": 963,
+          "text": "#cache['contexts'][] = 'locale.timezone'",
+          "correct": false
+        },
+        { "id": 964, "text": "#cache['max-age'] = 3600", "correct": false }
+      ]
+    },
+    {
+      "id": 97,
+      "question": "What is the advantage of using cache tags over clearing all caches manually?",
+      "qcm": [
+        {
+          "id": 971,
+          "text": "They allow fine-grained invalidation without affecting unrelated content",
+          "correct": true
+        },
+        {
+          "id": 972,
+          "text": "They automatically compress the cache",
+          "correct": false
+        },
+        {
+          "id": 973,
+          "text": "They make Drupal ignore Twig compilation errors",
+          "correct": false
+        },
+        { "id": 974, "text": "They disable the render cache", "correct": false }
+      ]
+    },
+    {
+      "id": 98,
+      "question": "Which function is used to merge cacheability metadata from child elements into a parent?",
+      "qcm": [
+        { "id": 981, "text": "CacheableMetadata::merge()", "correct": true },
+        { "id": 982, "text": "drupal_merge_cache()", "correct": false },
+        { "id": 983, "text": "cache_tags_merge()", "correct": false },
+        { "id": 984, "text": "theme_cache_inherit()", "correct": false }
+      ]
+    },
+    {
+      "id": 99,
+      "question": "How can you debug cacheability issues in Drupal render arrays?",
+      "qcm": [
+        {
+          "id": 991,
+          "text": "Enable cacheability metadata in Twig debug output",
+          "correct": true
+        },
+        {
+          "id": 992,
+          "text": "Set max-age to -1 in all render arrays",
+          "correct": false
+        },
+        { "id": 993, "text": "Disable Twig autoescape", "correct": false },
+        {
+          "id": 994,
+          "text": "Use hook_theme_suggestions_HOOK_alter()",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "question": "What is the effect of '#cache' => ['contexts' => ['session']]?",
+      "qcm": [
+        {
+          "id": 1001,
+          "text": "The element cache varies per user session",
+          "correct": true
+        },
+        {
+          "id": 1002,
+          "text": "The element is cached for anonymous users only",
+          "correct": false
+        },
+        {
+          "id": 1003,
+          "text": "The element cache expires every session cookie refresh",
+          "correct": false
+        },
+        {
+          "id": 1004,
+          "text": "It disables page caching entirely",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "question": "What is template file discovery in Drupal?",
+      "qcm": [
+        {
+          "id": 1011,
+          "text": "The process Drupal uses to find the correct Twig template based on context and suggestions",
+          "correct": true
+        },
+        {
+          "id": 1012,
+          "text": "A system to automatically generate CSS and JS files",
+          "correct": false
+        },
+        {
+          "id": 1013,
+          "text": "The process of registering modules in Drupal",
+          "correct": false
+        },
+        {
+          "id": 1014,
+          "text": "A method to store site configuration in YAML files",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "question": "Which of the following statements about Drupal's twig.* services is correct?",
+      "qcm": [
+        {
+          "id": 1021,
+          "text": "twig.extension allows adding custom Twig functions, filters, and globals",
+          "correct": true
+        },
+        {
+          "id": 1022,
+          "text": "twig.loader stores CSS and JS libraries",
+          "correct": false
+        },
+        {
+          "id": 1023,
+          "text": "twig.variable is used to render nodes directly",
+          "correct": false
+        },
+        {
+          "id": 1024,
+          "text": "theme.registry handles caching for Twig templates only",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "question": "What is the purpose of the twig.loader service in Drupal?",
+      "qcm": [
+        {
+          "id": 1031,
+          "text": "Loads Twig templates from theme and module directories",
+          "correct": true
+        },
+        {
+          "id": 1032,
+          "text": "Adds global variables to Twig templates",
+          "correct": false
+        },
+        {
+          "id": 1033,
+          "text": "Compiles CSS/JS assets for the front end",
+          "correct": false
+        },
+        {
+          "id": 1034,
+          "text": "Handles form submission in Twig templates",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "question": "Which service would you use to add a global variable accessible in all Twig templates?",
+      "qcm": [
+        { "id": 1041, "text": "twig.extension", "correct": true },
+        { "id": 1042, "text": "twig.loader", "correct": false },
+        { "id": 1043, "text": "theme.registry", "correct": false },
+        { "id": 1044, "text": "twig.variable", "correct": false }
+      ]
+    },
+    {
+      "id": 105,
+      "question": "What is the main role of the theme.registry service in relation to Twig templates?",
+      "qcm": [
+        {
+          "id": 1051,
+          "text": "Stores all theme hook information, including which Twig template to use",
+          "correct": true
+        },
+        {
+          "id": 1052,
+          "text": "Adds custom filters to Twig templates",
+          "correct": false
+        },
+        { "id": 1053, "text": "Manages CSS/JS aggregation", "correct": false },
+        {
+          "id": 1054,
+          "text": "Handles session variables in Twig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "question": "Which service is primarily used when creating custom Twig filters or functions?",
+      "qcm": [
+        { "id": 1061, "text": "twig.extension", "correct": true },
+        { "id": 1062, "text": "twig.loader", "correct": false },
+        { "id": 1063, "text": "theme.registry", "correct": false },
+        { "id": 1064, "text": "twig.variable", "correct": false }
+      ]
+    },
+    {
+      "id": 107,
+      "question": "Which of the following correctly adds a global variable to all Twig templates in Drupal?",
+      "qcm": [
+        {
+          "id": 1071,
+          "text": "\\Drupal::service('twig.extension')->addGlobal('variable_name', $value);",
+          "correct": true
+        },
+        {
+          "id": 1072,
+          "text": "\\Drupal::service('twig.loader')->addGlobal('variable_name', $value);",
+          "correct": false
+        },
+        {
+          "id": 1073,
+          "text": "hook_preprocess_page(['variable_name' => $value]);",
+          "correct": false
+        },
+        {
+          "id": 1074,
+          "text": "theme('variable_name', $value);",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "question": "Which of the following is a valid way to use a Twig filter in a template?",
+      "qcm": [
+        {
+          "id": 1081,
+          "text": "{{ content.field_name|raw }}",
+          "correct": true
+        },
+        {
+          "id": 1082,
+          "text": "{{ content.field_name->raw() }}",
+          "correct": false
+        },
+        {
+          "id": 1083,
+          "text": "{{ content.field_name|php_function('raw') }}",
+          "correct": false
+        },
+        {
+          "id": 1084,
+          "text": "{% raw %}{{ content.field_name }}{% endraw %}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "question": "Which YAML file is used to attach CSS and JS libraries to a theme or module in Drupal?",
+      "qcm": [
+        {
+          "id": 1091,
+          "text": "mymodule.libraries.yml",
+          "correct": true
+        },
+        {
+          "id": 1092,
+          "text": "theme.settings.yml",
+          "correct": false
+        },
+        {
+          "id": 1093,
+          "text": "mymodule.routing.yml",
+          "correct": false
+        },
+        {
+          "id": 1094,
+          "text": "core.services.yml",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "question": "How do you attach a library defined in libraries.yml to a Twig template?",
+      "qcm": [
+        {
+          "id": 1101,
+          "text": "{{ attach_library('mytheme/global-styling') }}",
+          "correct": true
+        },
+        {
+          "id": 1102,
+          "text": "\\Drupal::service('library')->attach('mytheme/global-styling');",
+          "correct": false
+        },
+        {
+          "id": 1103,
+          "text": "hook_preprocess_library('mytheme/global-styling');",
+          "correct": false
+        },
+        {
+          "id": 1104,
+          "text": "{{ include_library('mytheme/global-styling') }}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "question": "Which Twig filter formats a date in a template?",
+      "qcm": [
+        {
+          "id": 1121,
+          "text": "{{ node.created.value|date('Y-m-d') }}",
+          "correct": true
+        },
+        {
+          "id": 1122,
+          "text": "{{ node.created.format('Y-m-d') }}",
+          "correct": false
+        },
+        {
+          "id": 1123,
+          "text": "{{ node.created|datetime('Y-m-d') }}",
+          "correct": false
+        },
+        {
+          "id": 1124,
+          "text": "{{ node.created|format_date('Y-m-d') }}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "question": "How do you define a CSS library in libraries.yml?",
+      "qcm": [
+        {
+          "id": 1131,
+          "text": "global-styling:\n  css:\n    theme:\n      css/style.css: {}",
+          "correct": true
+        },
+        {
+          "id": 1132,
+          "text": "global-styling:\n  js:\n    css/style.css: {}",
+          "correct": false
+        },
+        {
+          "id": 1133,
+          "text": "global-styling:\n  styles:\n    theme:\n      css/style.css",
+          "correct": false
+        },
+        {
+          "id": 1134,
+          "text": "global-styling:\n  include:\n    css/style.css",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "question": "Which Twig filter is used to escape HTML in Drupal?",
+      "qcm": [
+        {
+          "id": 1141,
+          "text": "{{ content.field_name|escape }}",
+          "correct": true
+        },
+        {
+          "id": 1142,
+          "text": "{{ content.field_name|html_safe }}",
+          "correct": false
+        },
+        {
+          "id": 1143,
+          "text": "{{ content.field_name|raw }}",
+          "correct": false
+        },
+        {
+          "id": 1144,
+          "text": "{{ content.field_name|clean_html }}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "question": "How can a library defined in libraries.yml depend on another library?",
+      "qcm": [
+        {
+          "id": 1151,
+          "text": "global-styling:\n  css:\n    theme:\n      css/style.css: {}\n  dependencies:\n    - core/drupal.dialog",
+          "correct": true
+        },
+        {
+          "id": 1152,
+          "text": "global-styling:\n  include:\n    - core/drupal.dialog",
+          "correct": false
+        },
+        {
+          "id": 1153,
+          "text": "global-styling:\n  js:\n    - core/drupal.dialog.js",
+          "correct": false
+        },
+        {
+          "id": 1154,
+          "text": "global-styling:\n  dependencies: core/drupal.dialog.js",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "question": "Which Twig template is used by default to render a Drupal form?",
+      "qcm": [
+        { "id": 1161, "text": "form.html.twig", "correct": true },
+        { "id": 1162, "text": "form-element.html.twig", "correct": false },
+        { "id": 1163, "text": "page.html.twig", "correct": false },
+        { "id": 1164, "text": "block.html.twig", "correct": false }
+      ]
+    },
+    {
+      "id": 117,
+      "question": "Which Twig template is responsible for individual form elements?",
+      "qcm": [
+        { "id": 1171, "text": "form-element.html.twig", "correct": true },
+        { "id": 1172, "text": "form.html.twig", "correct": false },
+        { "id": 1173, "text": "page.html.twig", "correct": false },
+        { "id": 1174, "text": "node.html.twig", "correct": false }
+      ]
+    },
+    {
+      "id": 118,
+      "question": "Which hook can be used to alter form variables before rendering in Drupal 11?",
+      "qcm": [
+        { "id": 1181, "text": "hook_preprocess_form()", "correct": true },
+        { "id": 1182, "text": "hook_form_alter()", "correct": false },
+        {
+          "id": 1183,
+          "text": "hook_theme_suggestions_form()",
+          "correct": false
+        },
+        { "id": 1184, "text": "hook_form_element()", "correct": false }
+      ]
+    },
+    {
+      "id": 119,
+      "question": "If you want to override the markup of a specific form, which approach is recommended?",
+      "qcm": [
+        {
+          "id": 1191,
+          "text": "Create a template named form--[form-id].html.twig",
+          "correct": true
+        },
+        { "id": 1192, "text": "Edit form.html.twig in core", "correct": false },
+        {
+          "id": 1193,
+          "text": "Use a preprocess function named hook_form_element_alter()",
+          "correct": false
+        },
+        {
+          "id": 1194,
+          "text": "Modify the form through CSS only",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "question": "How can you add a CSS class to a specific form element in Drupal 11?",
+      "qcm": [
+        {
+          "id": 1201,
+          "text": "Using '#attributes' => ['class' => ['my-class']]",
+          "correct": true
+        },
+        {
+          "id": 1202,
+          "text": "Adding a class in the Twig template directly",
+          "correct": false
+        },
+        { "id": 1203, "text": "Using hook_form_submit()", "correct": false },
+        { "id": 1204, "text": "Using the libraries.yml file", "correct": false }
+      ]
+    },
+    {
+      "id": 121,
+      "question": "Which Twig tag allows you to include another template and override some of its blocks?",
+      "qcm": [
+        {
+          "id": 1211,
+          "text": "{% include 'header.html.twig' %}",
+          "correct": false
+        },
+        {
+          "id": 1212,
+          "text": "{% embed 'header.html.twig' %} {% endembed %}",
+          "correct": true
+        },
+        {
+          "id": 1213,
+          "text": "{% extends 'header.html.twig' %}",
+          "correct": false
+        },
+        {
+          "id": 1214,
+          "text": "{{ include('header.html.twig') }}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "question": "Which Twig tag is used to inherit a base template?",
+      "qcm": [
+        {
+          "id": 1221,
+          "text": "{% extends 'base.html.twig' %}",
+          "correct": true
+        },
+        {
+          "id": 1222,
+          "text": "{% include 'base.html.twig' %}",
+          "correct": false
+        },
+        {
+          "id": 1223,
+          "text": "{% embed 'base.html.twig' %}",
+          "correct": false
+        },
+        {
+          "id": 1224,
+          "text": "{{ extends('base.html.twig') }}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "question": "Which Twig function directly inserts the contents of another template?",
+      "qcm": [
+        {
+          "id": 1231,
+          "text": "{% embed 'footer.html.twig' %}",
+          "correct": false
+        },
+        {
+          "id": 1232,
+          "text": "{% include 'footer.html.twig' %}",
+          "correct": true
+        },
+        {
+          "id": 1233,
+          "text": "{% extends 'footer.html.twig' %}",
+          "correct": false
+        },
+        {
+          "id": 1234,
+          "text": "{{ include_template('footer.html.twig') }}",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "question": "What is the difference between `include` and `embed` in Twig?",
+      "qcm": [
+        {
+          "id": 1241,
+          "text": "`include` inserts a template as-is, `embed` allows block overrides",
+          "correct": true
+        },
+        {
+          "id": 1242,
+          "text": "`include` allows block overrides, `embed` does not",
+          "correct": false
+        },
+        {
+          "id": 1243,
+          "text": "They are fully interchangeable",
+          "correct": false
+        },
+        {
+          "id": 1244,
+          "text": "`embed` only works for JS files",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "question": "When using `extends`, which Twig tag defines sections that can be replaced in child templates?",
+      "qcm": [
+        {
+          "id": 1251,
+          "text": "{% block content %} ... {% endblock %}",
+          "correct": true
+        },
+        { "id": 1252, "text": "{% include content %}", "correct": false },
+        { "id": 1253, "text": "{% embed content %}", "correct": false },
+        { "id": 1254, "text": "{{ block('content') }}", "correct": false }
+      ]
+    },
+    {
+      "id": 126,
+      "question": "Can `embed` and `extends` be combined in the same Twig template?",
+      "qcm": [
+        {
+          "id": 1261,
+          "text": "Yes, `embed` can be used inside a template that extends another",
+          "correct": true
+        },
+        {
+          "id": 1262,
+          "text": "No, they are mutually exclusive",
+          "correct": false
+        },
+        {
+          "id": 1263,
+          "text": "Only `extends` can be nested",
+          "correct": false
+        },
+        { "id": 1264, "text": "Only `embed` can be nested", "correct": false }
+      ]
+    },
+    {
+      "id": 127,
+      "question": "What happens if an included template defines a block that also exists in the parent template?",
+      "qcm": [
+        {
+          "id": 1271,
+          "text": "The included template’s block does not override the parent",
+          "correct": true
+        },
+        {
+          "id": 1272,
+          "text": "It overrides the parent automatically",
+          "correct": false
+        },
+        { "id": 1273, "text": "Twig throws an error", "correct": false },
+        {
+          "id": 1274,
+          "text": "The parent template is ignored entirely",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "question": "Which Twig function in Drupal returns the public URL of a file entity?",
+      "qcm": [
+        { "id": 1281, "text": "file_url()", "correct": true },
+        { "id": 1282, "text": "url()", "correct": false },
+        { "id": 1283, "text": "path()", "correct": false },
+        { "id": 1284, "text": "asset()", "correct": false }
+      ]
+    },
+    {
+      "id": 129,
+      "question": "Which Twig filter is used to escape output for HTML in Drupal?",
+      "qcm": [
+        { "id": 1291, "text": "|e", "correct": true },
+        { "id": 1292, "text": "|escape_html", "correct": false },
+        { "id": 1293, "text": "|sanitize", "correct": false },
+        { "id": 1294, "text": "|clean", "correct": false }
+      ]
+    },
+    {
+      "id": 130,
+      "question": "Which Twig filter in Drupal formats a timestamp into a human-readable date?",
+      "qcm": [
+        { "id": 1301, "text": "|date", "correct": true },
+        { "id": 1302, "text": "|timestamp", "correct": false },
+        { "id": 1303, "text": "|format", "correct": false },
+        { "id": 1304, "text": "|render", "correct": false }
+      ]
+    },
+    {
+      "id": 131,
+      "question": "Which Twig function is used to render a render array inside a template?",
+      "qcm": [
+        { "id": 1311, "text": "render()", "correct": true },
+        { "id": 1312, "text": "drupal_render()", "correct": false },
+        { "id": 1313, "text": "print()", "correct": false },
+        { "id": 1314, "text": "view()", "correct": false }
+      ]
+    },
+    {
+      "id": 132,
+      "question": "Which contrib module allows you to load blocks, entities and fields directly from Twig?",
+      "qcm": [
+        { "id": 1321, "text": "Twig Tweak", "correct": true },
+        { "id": 1322, "text": "Devel", "correct": false },
+        { "id": 1323, "text": "Block Visibility Groups", "correct": false },
+        { "id": 1324, "text": "Twig Extra", "correct": false }
+      ]
+    },
+    {
+      "id": 133,
+      "question": "Which Twig Tweak function allows rendering of a block by its machine name?",
+      "qcm": [
+        { "id": 1331, "text": "drupal_block()", "correct": true },
+        { "id": 1332, "text": "block_view()", "correct": false },
+        { "id": 1333, "text": "render_block()", "correct": false },
+        { "id": 1334, "text": "block_render()", "correct": false }
+      ]
+    },
+    {
+      "id": 134,
+      "question": "Which filter in Twig outputs raw HTML without escaping?",
+      "qcm": [
+        { "id": 1341, "text": "|raw", "correct": true },
+        { "id": 1342, "text": "|safe", "correct": false },
+        { "id": 1343, "text": "|html", "correct": false },
+        { "id": 1344, "text": "|decode", "correct": false }
+      ]
+    },
+    {
+      "id": 135,
+      "question": "What is the default template naming pattern for a node view mode?",
+      "qcm": [
+        {
+          "id": 1351,
+          "text": "node--[type]--[view_mode].html.twig",
+          "correct": true
+        },
+        {
+          "id": 1352,
+          "text": "node-[type]-[view_mode].twig",
+          "correct": false
+        },
+        {
+          "id": 1353,
+          "text": "content-[type]-[view].html.twig",
+          "correct": false
+        },
+        { "id": 1354, "text": "node-[viewmode].html.twig", "correct": false }
+      ]
+    },
+    {
+      "id": 136,
+      "question": "Which CKEditor 5 feature in Drupal 11 allows theme-specific stylesheets to apply to the editor?",
+      "qcm": [
+        {
+          "id": 1361,
+          "text": "ckeditor5-stylesheets in .info.yml",
+          "correct": true
+        },
+        {
+          "id": 1362,
+          "text": "editor_css option in theme settings",
+          "correct": false
+        },
+        { "id": 1363, "text": "custom-ckeditor.css", "correct": false },
+        { "id": 1364, "text": "ckeditor_theme", "correct": false }
+      ]
+    },
+    {
+      "id": 137,
+      "question": "Which YAML file defines a CKEditor 5 plugin in a custom Drupal module?",
+      "qcm": [
+        { "id": 1371, "text": "yourmodule.ckeditor5.yml", "correct": true },
+        { "id": 1372, "text": "ckeditor_plugins.yml", "correct": false },
+        { "id": 1373, "text": "editor.plugin.yml", "correct": false },
+        { "id": 1374, "text": "ckeditor.config.yml", "correct": false }
+      ]
+    },
+    {
+      "id": 138,
+      "question": "Which Twig Tweak function can render a view and display?",
+      "qcm": [
+        { "id": 1381, "text": "drupal_view()", "correct": true },
+        { "id": 1382, "text": "render_view()", "correct": false },
+        { "id": 1383, "text": "view_display()", "correct": false },
+        { "id": 1384, "text": "get_view()", "correct": false }
+      ]
+    },
+    {
+      "id": 139,
+      "question": "Which Twig function in Drupal outputs the path to a theme or module?",
+      "qcm": [
+        { "id": 1391, "text": "active_theme_path()", "correct": false },
+        { "id": 1392, "text": "directory()", "correct": false },
+        { "id": 1393, "text": "active_theme()", "correct": false },
+        {
+          "id": 1394,
+          "text": "directory ? No native function — use drupal_get_path in PHP",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "question": "Which Twig filter can strip all HTML tags from a string in Drupal?",
+      "qcm": [
+        { "id": 1401, "text": "|striptags", "correct": true },
+        { "id": 1402, "text": "|remove_html", "correct": false },
+        { "id": 1403, "text": "|clean", "correct": false },
+        { "id": 1404, "text": "|plain_text", "correct": false }
+      ]
+    },
+    {
+      "id": 141,
+      "question": "Which module provides debugging of Twig templates by showing template suggestions in HTML comments?",
+      "qcm": [
+        { "id": 1411, "text": "Devel + Kint", "correct": false },
+        { "id": 1412, "text": "Twig Debug (core setting)", "correct": true },
+        { "id": 1413, "text": "Theme Developer", "correct": false },
+        { "id": 1414, "text": "Debug Tweak", "correct": false }
+      ]
+    },
+    {
+      "id": 142,
+      "question": "Which CKEditor 5 plugin replaces the legacy 'Styles dropdown' for custom classes?",
+      "qcm": [
+        {
+          "id": 1421,
+          "text": "CKEditor 5 Styles plugin (via Drupal config)",
+          "correct": true
+        },
+        { "id": 1422, "text": "Advanced Content Filter", "correct": false },
+        { "id": 1423, "text": "StyleSet plugin", "correct": false },
+        { "id": 1424, "text": "Classic Editor plugin", "correct": false }
+      ]
+    },
+    {
+      "id": 143,
+      "question": "In Twig, which global variable contains all attributes passed to a template?",
+      "qcm": [
+        { "id": 1431, "text": "attributes", "correct": true },
+        { "id": 1432, "text": "html_attributes", "correct": false },
+        { "id": 1433, "text": "vars", "correct": false },
+        { "id": 1434, "text": "attr", "correct": false }
+      ]
+    },
+    {
+      "id": 144,
+      "question": "Which Twig filter allows translation of a string in Drupal?",
+      "qcm": [
+        { "id": 1441, "text": "|t", "correct": true },
+        { "id": 1442, "text": "|translate", "correct": false },
+        { "id": 1443, "text": "|lang", "correct": false },
+        { "id": 1444, "text": "|localize", "correct": false }
+      ]
+    },
+    {
+      "id": 145,
+      "question": "What is the correct way to include a library in a Twig template?",
+      "qcm": [
+        {
+          "id": 1451,
+          "text": "{{ attach_library('theme/library_name') }}",
+          "correct": true
+        },
+        {
+          "id": 1452,
+          "text": "{{ library('theme/library_name') }}",
+          "correct": false
+        },
+        { "id": 1453, "text": "{% include_library %}", "correct": false },
+        { "id": 1454, "text": "{% attach %}", "correct": false }
+      ]
+    },
+    {
+      "id": 146,
+      "question": "Which module enhances CKEditor 5 to add custom buttons and toolbars easily?",
+      "qcm": [
+        { "id": 1461, "text": "Editor Advanced", "correct": false },
+        { "id": 1462, "text": "CKEditor 5 Plugin Manager", "correct": true },
+        { "id": 1463, "text": "Editor Extra Tools", "correct": false },
+        { "id": 1464, "text": "CKEditor Classic Tools", "correct": false }
+      ]
+    },
+    {
+      "id": 147,
+      "question": "Which Twig Tweak function can load a node by its ID?",
+      "qcm": [
+        { "id": 1471, "text": "drupal_entity('node', nid)", "correct": true },
+        { "id": 1472, "text": "node_load(nid)", "correct": false },
+        { "id": 1473, "text": "drupal_load_node()", "correct": false },
+        { "id": 1474, "text": "entity_load()", "correct": false }
+      ]
+    },
+    {
+      "id": 148,
+      "question": "Which core module must be enabled to use Layout Builder in Drupal 11?",
+      "qcm": [
+        { "id": 1481, "text": "Block", "correct": false },
+        { "id": 1482, "text": "Layout Builder", "correct": true },
+        { "id": 1483, "text": "Views UI", "correct": false },
+        { "id": 1484, "text": "Field UI", "correct": false }
+      ]
+    },
+    {
+      "id": 149,
+      "question": "What is the hook to alter Layout Builder available sections?",
+      "qcm": [
+        {
+          "id": 1491,
+          "text": "hook_layout_builder_section_info_alter()",
+          "correct": true
+        },
+        { "id": 1492, "text": "hook_block_view_alter()", "correct": false },
+        {
+          "id": 1493,
+          "text": "hook_theme_suggestions_HOOK()",
+          "correct": false
+        },
+        { "id": 1494, "text": "hook_entity_view_alter()", "correct": false }
+      ]
+    },
+    {
+      "id": 150,
+      "question": "Which configuration entity stores a Layout Builder layout for a display?",
+      "qcm": [
+        { "id": 1501, "text": "layout_builder__layout", "correct": true },
+        { "id": 1502, "text": "block_content", "correct": false },
+        { "id": 1503, "text": "layout_config", "correct": false },
+        { "id": 1504, "text": "theme_layout", "correct": false }
+      ]
+    },
+    {
+      "id": 151,
+      "question": "Which permission allows a user to use Layout Builder?",
+      "qcm": [
+        { "id": 1511, "text": "Administer blocks", "correct": false },
+        { "id": 1512, "text": "Configure any layout", "correct": true },
+        { "id": 1513, "text": "Edit theme settings", "correct": false },
+        { "id": 1514, "text": "Use contextual links", "correct": false }
+      ]
+    },
+    {
+      "id": 152,
+      "question": "Which function renders a Layout Builder section in PHP?",
+      "qcm": [
+        {
+          "id": 1521,
+          "text": "layout_builder_render_section()",
+          "correct": true
+        },
+        { "id": 1522, "text": "drupal_render()", "correct": false },
+        { "id": 1523, "text": "render_block()", "correct": false },
+        { "id": 1524, "text": "entity_view()", "correct": false }
+      ]
+    },
+    {
+      "id": 153,
+      "question": "What is the theme hook to override Layout Builder's section template?",
+      "qcm": [
+        { "id": 1531, "text": "layout_builder_section", "correct": true },
+        { "id": 1532, "text": "block", "correct": false },
+        { "id": 1533, "text": "page", "correct": false },
+        { "id": 1534, "text": "region", "correct": false }
+      ]
+    },
+    {
+      "id": 154,
+      "question": "Which YAML file defines component metadata in a theme?",
+      "qcm": [
+        { "id": 1541, "text": "component.yml", "correct": true },
+        { "id": 1542, "text": "info.yml", "correct": false },
+        { "id": 1543, "text": "theme.yml", "correct": false },
+        { "id": 1544, "text": "libraries.yml", "correct": false }
+      ]
+    },
+    {
+      "id": 155,
+      "question": "Which theme hook is used for reusable component templates?",
+      "qcm": [
+        { "id": 1551, "text": "theme_hook()", "correct": false },
+        { "id": 1552, "text": "theme()", "correct": false },
+        { "id": 1553, "text": "hook_theme()", "correct": true },
+        { "id": 1554, "text": "hook_preprocess()", "correct": false }
+      ]
+    },
+    {
+      "id": 156,
+      "question": "Which preprocess function targets a specific component template?",
+      "qcm": [
+        { "id": 1561, "text": "template_preprocess_HOOK()", "correct": true },
+        { "id": 1562, "text": "hook_block_view()", "correct": false },
+        {
+          "id": 1563,
+          "text": "hook_theme_suggestions_alter()",
+          "correct": false
+        },
+        { "id": 1564, "text": "theme_component()", "correct": false }
+      ]
+    },
+    {
+      "id": 157,
+      "question": "How do you add custom libraries to a component in Drupal themes?",
+      "qcm": [
+        {
+          "id": 1571,
+          "text": "Declare them in the component.yml file",
+          "correct": true
+        },
+        { "id": 1572, "text": "Hardcode them in HTML", "correct": false },
+        { "id": 1573, "text": "Place them in the Twig file", "correct": false },
+        { "id": 1574, "text": "Add them to settings.php", "correct": false }
+      ]
+    },
+    {
+      "id": 158,
+      "question": "Which service provides Layout Builder's section storage?",
+      "qcm": [
+        {
+          "id": 1581,
+          "text": "layout_builder.section_storage_manager",
+          "correct": true
+        },
+        { "id": 1582, "text": "entity_type.manager", "correct": false },
+        { "id": 1583, "text": "theme.manager", "correct": false },
+        { "id": 1584, "text": "plugin.manager.layout", "correct": false }
+      ]
+    },
+    {
+      "id": 159,
+      "question": "How do you override a specific block template provided by Layout Builder?",
+      "qcm": [
+        { "id": 1591, "text": "block--BLOCK_ID.html.twig", "correct": true },
+        { "id": 1592, "text": "layout--BLOCK_ID.html.twig", "correct": false },
+        { "id": 1593, "text": "page--BLOCK_ID.html.twig", "correct": false },
+        {
+          "id": 1594,
+          "text": "component--BLOCK_ID.html.twig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "question": "Which hook allows you to alter theme suggestions for components?",
+      "qcm": [
+        {
+          "id": 1601,
+          "text": "hook_theme_suggestions_HOOK_alter()",
+          "correct": true
+        },
+        { "id": 1602, "text": "hook_theme_alter()", "correct": false },
+        { "id": 1603, "text": "hook_theme_registry_alter()", "correct": false },
+        { "id": 1604, "text": "hook_preprocess_alter()", "correct": false }
+      ]
+    },
+    {
+      "id": 161,
+      "question": "Which Layout Builder feature allows custom layouts per node?",
+      "qcm": [
+        { "id": 1611, "text": "Overrides", "correct": true },
+        { "id": 1612, "text": "Contextual filters", "correct": false },
+        { "id": 1613, "text": "Theme suggestions", "correct": false },
+        { "id": 1614, "text": "Regions", "correct": false }
+      ]
+    },
+    {
+      "id": 162,
+      "question": "What is the default template file for a Layout Builder section?",
+      "qcm": [
+        {
+          "id": 1621,
+          "text": "layout-builder-section.html.twig",
+          "correct": true
+        },
+        { "id": 1622, "text": "section.html.twig", "correct": false },
+        { "id": 1623, "text": "page.html.twig", "correct": false },
+        { "id": 1624, "text": "block.html.twig", "correct": false }
+      ]
+    },
+    {
+      "id": 163,
+      "question": "Which theme function renders components programmatically?",
+      "qcm": [
+        { "id": 1631, "text": "theme()", "correct": true },
+        { "id": 1632, "text": "drupal_render()", "correct": false },
+        { "id": 1633, "text": "render_component()", "correct": false },
+        { "id": 1634, "text": "twig_render()", "correct": false }
+      ]
+    },
+    {
+      "id": 164,
+      "question": "Which Drupal file declares the regions where Layout Builder sections are placed?",
+      "qcm": [
+        { "id": 1641, "text": "THEME.info.yml", "correct": true },
+        { "id": 1642, "text": "component.yml", "correct": false },
+        { "id": 1643, "text": "libraries.yml", "correct": false },
+        { "id": 1644, "text": "settings.php", "correct": false }
+      ]
+    },
+    {
+      "id": 165,
+      "question": "Which Layout Builder API class defines section components?",
+      "qcm": [
+        { "id": 1651, "text": "SectionComponent", "correct": true },
+        { "id": 1652, "text": "LayoutBlock", "correct": false },
+        { "id": 1653, "text": "EntityDisplay", "correct": false },
+        { "id": 1654, "text": "ViewBuilder", "correct": false }
+      ]
+    },
+    {
+      "id": 166,
+      "question": "Which preprocess function lets you add variables to component templates?",
+      "qcm": [
+        { "id": 1661, "text": "template_preprocess()", "correct": false },
+        { "id": 1662, "text": "template_preprocess_HOOK()", "correct": true },
+        { "id": 1663, "text": "hook_theme()", "correct": false },
+        { "id": 1664, "text": "hook_component_alter()", "correct": false }
+      ]
+    },
+    {
+      "id": 167,
+      "question": "Which Layout Builder template is used for individual blocks inside a section?",
+      "qcm": [
+        {
+          "id": 1671,
+          "text": "layout-builder-block.html.twig",
+          "correct": true
+        },
+        { "id": 1672, "text": "block.html.twig", "correct": false },
+        { "id": 1673, "text": "region.html.twig", "correct": false },
+        { "id": 1674, "text": "section.html.twig", "correct": false }
+      ]
+    },
+    {
+      "id": 169,
+      "question": "Which UI option in Views allows you to restrict the displayed content by taxonomy terms?",
+      "qcm": [
+        { "id": 1691, "text": "Contextual Filters", "correct": false },
+        { "id": 1692, "text": "Filter Criteria", "correct": true },
+        { "id": 1693, "text": "Field Rewriting", "correct": false },
+        { "id": 1694, "text": "Relationships", "correct": false }
+      ]
+    },
+    {
+      "id": 170,
+      "question": "How can you display a View as a block on a Drupal page?",
+      "qcm": [
+        {
+          "id": 1701,
+          "text": "Enable the block display in the View and place it via Block Layout",
+          "correct": true
+        },
+        { "id": 1702, "text": "Create a new node", "correct": false },
+        { "id": 1703, "text": "Override the theme", "correct": false },
+        { "id": 1704, "text": "Use drush to place the View", "correct": false }
+      ]
+    },
+    {
+      "id": 171,
+      "question": "Which Views feature allows you to pass dynamic arguments to filter results?",
+      "qcm": [
+        { "id": 1711, "text": "Field Rewriting", "correct": false },
+        { "id": 1712, "text": "Contextual Filters", "correct": true },
+        { "id": 1713, "text": "Caching Settings", "correct": false },
+        { "id": 1714, "text": "Pager", "correct": false }
+      ]
+    },
+    {
+      "id": 172,
+      "question": "Which Views option lets you group results by a field value?",
+      "qcm": [
+        { "id": 1721, "text": "Aggregation Settings", "correct": false },
+        {
+          "id": 1722,
+          "text": "Format > Settings > Grouping field",
+          "correct": true
+        },
+        { "id": 1723, "text": "Relationships", "correct": false },
+        { "id": 1724, "text": "Contextual Filters", "correct": false }
+      ]
+    },
+    {
+      "id": 173,
+      "question": "What must be added to a View to show fields from a related entity (like author fields)?",
+      "qcm": [
+        { "id": 1731, "text": "A Relationship", "correct": true },
+        { "id": 1732, "text": "A Filter Criterion", "correct": false },
+        { "id": 1733, "text": "A Header", "correct": false },
+        { "id": 1734, "text": "A Display", "correct": false }
+      ]
+    },
+    {
+      "id": 174,
+      "question": "Which Views setting controls how many items are shown per page?",
+      "qcm": [
+        { "id": 1741, "text": "Pager settings", "correct": true },
+        { "id": 1742, "text": "Row settings", "correct": false },
+        { "id": 1743, "text": "Filter Criteria", "correct": false },
+        { "id": 1744, "text": "Access settings", "correct": false }
+      ]
+    },
+    {
+      "id": 175,
+      "question": "How can you expose a filter to site visitors in Views?",
+      "qcm": [
+        {
+          "id": 1751,
+          "text": "Enable the 'Expose this filter to visitors' option",
+          "correct": true
+        },
+        { "id": 1752, "text": "Enable caching", "correct": false },
+        { "id": 1753, "text": "Add a Contextual Filter", "correct": false },
+        { "id": 1754, "text": "Create a custom module", "correct": false }
+      ]
+    },
+    {
+      "id": 176,
+      "question": "Which plugin format displays each View row with a custom template per row?",
+      "qcm": [
+        { "id": 1761, "text": "Fields", "correct": false },
+        { "id": 1762, "text": "Unformatted list", "correct": true },
+        { "id": 1763, "text": "Grid", "correct": false },
+        { "id": 1764, "text": "Attachment", "correct": false }
+      ]
+    },
+    {
+      "id": 177,
+      "question": "Which Views display type can be attached to another View?",
+      "qcm": [
+        { "id": 1771, "text": "Block", "correct": false },
+        { "id": 1772, "text": "Page", "correct": false },
+        { "id": 1773, "text": "Attachment", "correct": true },
+        { "id": 1774, "text": "REST export", "correct": false }
+      ]
+    },
+    {
+      "id": 178,
+      "question": "To override a View template, where should you place your custom Twig template?",
+      "qcm": [
+        {
+          "id": 1781,
+          "text": "In your theme's templates/views directory",
+          "correct": true
+        },
+        { "id": 1782, "text": "In modules/custom", "correct": false },
+        { "id": 1783, "text": "In /core/templates", "correct": false },
+        { "id": 1784, "text": "Anywhere in your theme", "correct": false }
+      ]
+    },
+    {
+      "id": 179,
+      "question": "Which token allows you to rewrite a field output using another field’s value?",
+      "qcm": [
+        { "id": 1791, "text": "[field_other]", "correct": true },
+        { "id": 1792, "text": "{{ other.field }}", "correct": false },
+        { "id": 1793, "text": "[[field]]", "correct": false },
+        { "id": 1794, "text": "!!field!!", "correct": false }
+      ]
+    },
+    {
+      "id": 180,
+      "question": "Which caching option in Views improves performance but still refreshes periodically?",
+      "qcm": [
+        { "id": 1801, "text": "Tag-based cache invalidation", "correct": true },
+        { "id": 1802, "text": "No caching", "correct": false },
+        { "id": 1803, "text": "Disable render caching", "correct": false },
+        { "id": 1804, "text": "Custom PHP caching", "correct": false }
+      ]
+    },
+    {
+      "id": 181,
+      "question": "Which permission controls access to the Views UI?",
+      "qcm": [
+        { "id": 1811, "text": "Administer Views", "correct": true },
+        { "id": 1812, "text": "Administer nodes", "correct": false },
+        { "id": 1813, "text": "Use contextual links", "correct": false },
+        { "id": 1814, "text": "Administer modules", "correct": false }
+      ]
+    },
+    {
+      "id": 182,
+      "question": "How can you provide a View as JSON output?",
+      "qcm": [
+        { "id": 1821, "text": "Add a REST export display", "correct": true },
+        { "id": 1822, "text": "Enable the JSON module", "correct": false },
+        { "id": 1823, "text": "Add a Contextual Filter", "correct": false },
+        { "id": 1824, "text": "Enable Ajax for the View", "correct": false }
+      ]
+    },
+    {
+      "id": 183,
+      "question": "Which Views display plugin is used to insert a View into another View as a field?",
+      "qcm": [
+        {
+          "id": 1831,
+          "text": "Views field (View result as field)",
+          "correct": true
+        },
+        { "id": 1832, "text": "Contextual Filters", "correct": false },
+        { "id": 1833, "text": "Relationships", "correct": false },
+        { "id": 1834, "text": "Attachment", "correct": false }
+      ]
+    },
+    {
+      "id": 184,
+      "question": "Which module must be enabled to use Views?",
+      "qcm": [
+        { "id": 1841, "text": "Views UI", "correct": true },
+        { "id": 1842, "text": "Block", "correct": false },
+        { "id": 1843, "text": "Twig Tweak", "correct": false },
+        { "id": 1844, "text": "Layout Builder", "correct": false }
+      ]
+    },
+    {
+      "id": 185,
+      "question": "Which setting controls the HTML element wrapper for each View row?",
+      "qcm": [
+        { "id": 1851, "text": "Row style settings", "correct": true },
+        { "id": 1852, "text": "Pager", "correct": false },
+        { "id": 1853, "text": "Contextual filters", "correct": false },
+        { "id": 1854, "text": "Header settings", "correct": false }
+      ]
+    },
+    {
+      "id": 186,
+      "question": "How can you make a View block appear only on specific content types?",
+      "qcm": [
+        {
+          "id": 1861,
+          "text": "Use block visibility conditions",
+          "correct": true
+        },
+        { "id": 1862, "text": "Use Contextual filters", "correct": false },
+        { "id": 1863, "text": "Use a custom Twig template", "correct": false },
+        { "id": 1864, "text": "Disable caching", "correct": false }
+      ]
+    },
+    {
+      "id": 187,
+      "question": "Which Views feature lets you alter the output markup of fields without overriding Twig templates?",
+      "qcm": [
+        { "id": 1871, "text": "Field rewrite", "correct": true },
+        { "id": 1872, "text": "Theme hook", "correct": false },
+        { "id": 1873, "text": "Attachment display", "correct": false },
+        { "id": 1874, "text": "Contextual filter", "correct": false }
+      ]
+    },
+    {
+      "id": 188,
+      "question": "Which hook can alter a View query before it runs?",
+      "qcm": [
+        { "id": 1881, "text": "hook_views_query_alter()", "correct": true },
+        { "id": 1882, "text": "hook_query_alter()", "correct": false },
+        { "id": 1883, "text": "hook_views_pre_render()", "correct": false },
+        { "id": 1884, "text": "hook_form_alter()", "correct": false }
+      ]
+    }
+  ]
+}

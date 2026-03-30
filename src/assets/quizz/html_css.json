@@ -1,0 +1,1364 @@
+{
+  "quizz": [
+    {
+      "id": 1,
+      "question": "Which HTML element attribute defines a custom data attribute?",
+      "qcm": [
+        { "id": 11, "text": "data-*", "correct": true },
+        { "id": 12, "text": "custom-*", "correct": false },
+        { "id": 13, "text": "attr-*", "correct": false },
+        { "id": 14, "text": "meta-*", "correct": false }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which HTML element can contain both block-level and inline-level elements without restrictions?",
+      "qcm": [
+        { "id": 21, "text": "<div>", "correct": true },
+        { "id": 22, "text": "<span>", "correct": false },
+        { "id": 23, "text": "<p>", "correct": false },
+        { "id": 24, "text": "<strong>", "correct": false }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "What is the default value of the CSS 'position' property?",
+      "qcm": [
+        { "id": 31, "text": "absolute", "correct": false },
+        { "id": 32, "text": "relative", "correct": false },
+        { "id": 33, "text": "static", "correct": true },
+        { "id": 34, "text": "inherit", "correct": false }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Which CSS property controls whether flex items are forced onto one line or can wrap onto multiple lines?",
+      "qcm": [
+        { "id": 41, "text": "flex-wrap", "correct": true },
+        { "id": 42, "text": "flex-flow", "correct": false },
+        { "id": 43, "text": "align-items", "correct": false },
+        { "id": 44, "text": "flex-direction", "correct": false }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Which CSS selector selects an element only if it is the direct child of another element?",
+      "qcm": [
+        { "id": 51, "text": "E > F", "correct": true },
+        { "id": 52, "text": "E + F", "correct": false },
+        { "id": 53, "text": "E F", "correct": false },
+        { "id": 54, "text": "E ~ F", "correct": false }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "In CSS Grid, what does 'grid-template-areas' define?",
+      "qcm": [
+        {
+          "id": 61,
+          "text": "Named regions of the grid layout",
+          "correct": true
+        },
+        { "id": 62, "text": "Number of rows and columns", "correct": false },
+        { "id": 63, "text": "Grid item spacing", "correct": false },
+        { "id": 64, "text": "Z-index stacking", "correct": false }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "What is the difference between 'relative' and 'absolute' positioning?",
+      "qcm": [
+        {
+          "id": 71,
+          "text": "Relative positions an element based on the viewport",
+          "correct": false
+        },
+        {
+          "id": 72,
+          "text": "Absolute positions an element relative to the nearest positioned ancestor",
+          "correct": true
+        },
+        {
+          "id": 73,
+          "text": "Relative removes element from the normal flow",
+          "correct": false
+        },
+        {
+          "id": 74,
+          "text": "Absolute inherits parent positioning",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Which HTML element defines an interactive disclosure widget for user interaction?",
+      "qcm": [
+        { "id": 81, "text": "<summary>", "correct": false },
+        { "id": 82, "text": "<details>", "correct": true },
+        { "id": 83, "text": "<dialog>", "correct": false },
+        { "id": 84, "text": "<section>", "correct": false }
+      ]
+    },
+    {
+      "id": 9,
+      "question": "What does the 'clip-path' CSS property do?",
+      "qcm": [
+        {
+          "id": 91,
+          "text": "Defines visible area of an element",
+          "correct": true
+        },
+        { "id": 92, "text": "Crops an image permanently", "correct": false },
+        { "id": 93, "text": "Adds border radius", "correct": false },
+        { "id": 94, "text": "Applies a mask filter", "correct": false }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "What is the difference between 'em' and 'rem' units in CSS?",
+      "qcm": [
+        {
+          "id": 101,
+          "text": "'em' is relative to the parent element's font-size, 'rem' to the root element's font-size",
+          "correct": true
+        },
+        { "id": 102, "text": "'rem' is always 16px", "correct": false },
+        { "id": 103, "text": "'em' is absolute", "correct": false },
+        { "id": 104, "text": "They are interchangeable", "correct": false }
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Which HTML attribute forces an image to load lazily in modern browsers?",
+      "qcm": [
+        { "id": 111, "text": "loading=\"lazy\"", "correct": true },
+        { "id": 112, "text": "defer", "correct": false },
+        { "id": 113, "text": "lazyload", "correct": false },
+        { "id": 114, "text": "async", "correct": false }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Which CSS property is used to define how extra content is handled when it overflows an element’s box?",
+      "qcm": [
+        { "id": 121, "text": "overflow", "correct": true },
+        { "id": 122, "text": "clip", "correct": false },
+        { "id": 123, "text": "scroll", "correct": false },
+        { "id": 124, "text": "visible", "correct": false }
+      ]
+    },
+    {
+      "id": 13,
+      "question": "What is the difference between 'inline' and 'inline-block' elements?",
+      "qcm": [
+        {
+          "id": 131,
+          "text": "Inline-block allows width and height while inline does not",
+          "correct": true
+        },
+        {
+          "id": 132,
+          "text": "Inline-block always breaks to a new line",
+          "correct": false
+        },
+        {
+          "id": 133,
+          "text": "Inline elements are floated by default",
+          "correct": false
+        },
+        { "id": 134, "text": "There is no difference", "correct": false }
+      ]
+    },
+    {
+      "id": 14,
+      "question": "In CSS, what does 'contain: layout;' do?",
+      "qcm": [
+        {
+          "id": 141,
+          "text": "Creates a new containing block for layout purposes",
+          "correct": true
+        },
+        { "id": 142, "text": "Adds a border container", "correct": false },
+        { "id": 143, "text": "Resets z-index stacking", "correct": false },
+        { "id": 144, "text": "Forces flex layout", "correct": false }
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Which HTML element defines a self-contained piece of content, often with its own heading?",
+      "qcm": [
+        { "id": 151, "text": "<section>", "correct": false },
+        { "id": 152, "text": "<article>", "correct": true },
+        { "id": 153, "text": "<aside>", "correct": false },
+        { "id": 154, "text": "<main>", "correct": false }
+      ]
+    },
+    {
+      "id": 16,
+      "question": "Which CSS function allows you to define colors with transparency using hex format?",
+      "qcm": [
+        { "id": 161, "text": "#RRGGBBAA", "correct": true },
+        { "id": 162, "text": "rgb-trans()", "correct": false },
+        { "id": 163, "text": "opacity()", "correct": false },
+        { "id": 164, "text": "transparent()", "correct": false }
+      ]
+    },
+    {
+      "id": 17,
+      "question": "What does the 'isolation: isolate;' CSS property do?",
+      "qcm": [
+        {
+          "id": 171,
+          "text": "Creates a new stacking context for an element",
+          "correct": true
+        },
+        { "id": 172, "text": "Makes element invisible", "correct": false },
+        { "id": 173, "text": "Combines background layers", "correct": false },
+        {
+          "id": 174,
+          "text": "Forces isolation of flex items",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "question": "Which HTML element is used to display a scalar measurement within a known range?",
+      "qcm": [
+        { "id": 181, "text": "<meter>", "correct": true },
+        { "id": 182, "text": "<progress>", "correct": false },
+        { "id": 183, "text": "<output>", "correct": false },
+        { "id": 184, "text": "<range>", "correct": false }
+      ]
+    },
+    {
+      "id": 19,
+      "question": "In CSS Grid, what does 'justify-items' control?",
+      "qcm": [
+        {
+          "id": 191,
+          "text": "Horizontal alignment of items within their grid area",
+          "correct": true
+        },
+        {
+          "id": 192,
+          "text": "Vertical alignment of grid container",
+          "correct": false
+        },
+        { "id": 193, "text": "Spacing between grid rows", "correct": false },
+        { "id": 194, "text": "Grid column size", "correct": false }
+      ]
+    },
+    {
+      "id": 20,
+      "question": "What is the main difference between <link> and @import for including CSS?",
+      "qcm": [
+        {
+          "id": 201,
+          "text": "<link> loads CSS faster because it’s not blocked by rendering",
+          "correct": true
+        },
+        {
+          "id": 202,
+          "text": "@import always loads before <link>",
+          "correct": false
+        },
+        {
+          "id": 203,
+          "text": "There is no difference in performance",
+          "correct": false
+        },
+        {
+          "id": 204,
+          "text": "@import can only load local files",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "question": "Which HTML attribute makes an input field’s value persist after page refresh in some browsers?",
+      "qcm": [
+        { "id": 211, "text": "value", "correct": false },
+        { "id": 212, "text": "autocomplete", "correct": true },
+        { "id": 213, "text": "persist", "correct": false },
+        { "id": 214, "text": "default", "correct": false }
+      ]
+    },
+    {
+      "id": 22,
+      "question": "Which CSS pseudo-class targets the first element of its type within a parent?",
+      "qcm": [
+        { "id": 221, "text": ":first-child", "correct": false },
+        { "id": 222, "text": ":first-of-type", "correct": true },
+        { "id": 223, "text": ":nth-child(1)", "correct": false },
+        { "id": 224, "text": ":root", "correct": false }
+      ]
+    },
+    {
+      "id": 23,
+      "question": "Which HTML element represents a self-contained interactive component like a disclosure or popup?",
+      "qcm": [
+        { "id": 231, "text": "<dialog>", "correct": true },
+        { "id": 232, "text": "<aside>", "correct": false },
+        { "id": 233, "text": "<output>", "correct": false },
+        { "id": 234, "text": "<figure>", "correct": false }
+      ]
+    },
+    {
+      "id": 24,
+      "question": "In CSS Grid, which property sets the space between rows?",
+      "qcm": [
+        { "id": 241, "text": "row-gap", "correct": true },
+        { "id": 242, "text": "grid-spacing", "correct": false },
+        { "id": 243, "text": "gap-y", "correct": false },
+        { "id": 244, "text": "grid-rows", "correct": false }
+      ]
+    },
+    {
+      "id": 25,
+      "question": "What does 'aria-hidden=\"true\"' do in HTML?",
+      "qcm": [
+        { "id": 251, "text": "Hides the element visually", "correct": false },
+        {
+          "id": 252,
+          "text": "Removes the element from the accessibility tree",
+          "correct": true
+        },
+        { "id": 253, "text": "Prevents clicks", "correct": false },
+        { "id": 254, "text": "Disables keyboard focus", "correct": false }
+      ]
+    },
+    {
+      "id": 26,
+      "question": "Which CSS property changes how flex items shrink relative to others?",
+      "qcm": [
+        { "id": 261, "text": "flex-shrink", "correct": true },
+        { "id": 262, "text": "flex-grow", "correct": false },
+        { "id": 263, "text": "flex-basis", "correct": false },
+        { "id": 264, "text": "order", "correct": false }
+      ]
+    },
+    {
+      "id": 27,
+      "question": "Which HTML element groups options within a select element?",
+      "qcm": [
+        { "id": 271, "text": "<option-group>", "correct": false },
+        { "id": 272, "text": "<group>", "correct": false },
+        { "id": 273, "text": "<optgroup>", "correct": true },
+        { "id": 274, "text": "<fieldset>", "correct": false }
+      ]
+    },
+    {
+      "id": 28,
+      "question": "What is the main difference between inline SVG and using <img src='…'> with SVG?",
+      "qcm": [
+        {
+          "id": 281,
+          "text": "Inline SVG allows styling with CSS and JS",
+          "correct": true
+        },
+        { "id": 282, "text": "No difference", "correct": false },
+        {
+          "id": 283,
+          "text": "Only <img> supports animation",
+          "correct": false
+        },
+        { "id": 284, "text": "Inline SVG loads slower", "correct": false }
+      ]
+    },
+    {
+      "id": 29,
+      "question": "Which CSS property controls how text wraps around floats?",
+      "qcm": [
+        { "id": 291, "text": "clear", "correct": true },
+        { "id": 292, "text": "overflow-wrap", "correct": false },
+        { "id": 293, "text": "word-break", "correct": false },
+        { "id": 294, "text": "float-wrap", "correct": false }
+      ]
+    },
+    {
+      "id": 30,
+      "question": "Which HTML attribute defines a list of possible autocomplete values for an input?",
+      "qcm": [
+        { "id": 301, "text": "list", "correct": true },
+        { "id": 302, "text": "choices", "correct": false },
+        { "id": 303, "text": "suggestions", "correct": false },
+        { "id": 304, "text": "autocomplete", "correct": false }
+      ]
+    },
+    {
+      "id": 31,
+      "question": "Which CSS function allows mixing colors?",
+      "qcm": [
+        { "id": 311, "text": "color-mix()", "correct": true },
+        { "id": 312, "text": "mix-colors()", "correct": false },
+        { "id": 313, "text": "blend()", "correct": false },
+        { "id": 314, "text": "rgba()", "correct": false }
+      ]
+    },
+    {
+      "id": 32,
+      "question": "What is the default display value of the <picture> element?",
+      "qcm": [
+        { "id": 321, "text": "inline", "correct": false },
+        { "id": 322, "text": "block", "correct": true },
+        { "id": 323, "text": "inline-block", "correct": false },
+        { "id": 324, "text": "flex", "correct": false }
+      ]
+    },
+    {
+      "id": 33,
+      "question": "Which CSS pseudo-class applies when an element is being clicked?",
+      "qcm": [
+        { "id": 331, "text": ":focus", "correct": false },
+        { "id": 332, "text": ":hover", "correct": false },
+        { "id": 333, "text": ":active", "correct": true },
+        { "id": 334, "text": ":pressed", "correct": false }
+      ]
+    },
+    {
+      "id": 34,
+      "question": "Which HTML attribute defines the language of an element's content?",
+      "qcm": [
+        { "id": 341, "text": "lang", "correct": true },
+        { "id": 342, "text": "locale", "correct": false },
+        { "id": 343, "text": "xml:lang", "correct": false },
+        { "id": 344, "text": "language", "correct": false }
+      ]
+    },
+    {
+      "id": 35,
+      "question": "Which CSS property creates extra space inside an element’s border?",
+      "qcm": [
+        { "id": 351, "text": "padding", "correct": true },
+        { "id": 352, "text": "margin", "correct": false },
+        { "id": 353, "text": "border-spacing", "correct": false },
+        { "id": 354, "text": "gap", "correct": false }
+      ]
+    },
+    {
+      "id": 36,
+      "question": "Which HTML element defines a label for a control in a form?",
+      "qcm": [
+        { "id": 361, "text": "<caption>", "correct": false },
+        { "id": 362, "text": "<label>", "correct": true },
+        { "id": 363, "text": "<fieldset>", "correct": false },
+        { "id": 364, "text": "<legend>", "correct": false }
+      ]
+    },
+    {
+      "id": 37,
+      "question": "What does the CSS 'backdrop-filter' property do?",
+      "qcm": [
+        {
+          "id": 371,
+          "text": "Applies graphical effects to the area behind an element",
+          "correct": true
+        },
+        { "id": 372, "text": "Blurs the element’s border", "correct": false },
+        { "id": 373, "text": "Creates a shadow", "correct": false },
+        {
+          "id": 374,
+          "text": "Adds transparency to an element",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "question": "Which CSS property defines the algorithm used to lay out flex items?",
+      "qcm": [
+        { "id": 381, "text": "flex-flow", "correct": false },
+        { "id": 382, "text": "justify-content", "correct": false },
+        { "id": 383, "text": "flex-direction", "correct": true },
+        { "id": 384, "text": "order", "correct": false }
+      ]
+    },
+    {
+      "id": 39,
+      "question": "Which HTML element is used to embed an external interactive application or content?",
+      "qcm": [
+        { "id": 391, "text": "<object>", "correct": true },
+        { "id": 392, "text": "<iframe>", "correct": false },
+        { "id": 393, "text": "<embed>", "correct": false },
+        { "id": 394, "text": "<canvas>", "correct": false }
+      ]
+    },
+    {
+      "id": 40,
+      "question": "Which CSS pseudo-class targets elements when their placeholder text is shown?",
+      "qcm": [
+        { "id": 401, "text": ":placeholder-shown", "correct": true },
+        { "id": 402, "text": "::placeholder", "correct": false },
+        { "id": 403, "text": ":focus-placeholder", "correct": false },
+        { "id": 404, "text": ":empty", "correct": false }
+      ]
+    },
+    {
+      "id": 41,
+      "question": "Which CSS property allows an element to span multiple grid columns?",
+      "qcm": [
+        { "id": 411, "text": "grid-span", "correct": false },
+        { "id": 412, "text": "grid-column", "correct": true },
+        { "id": 413, "text": "column-span", "correct": false },
+        { "id": 414, "text": "grid-columns", "correct": false }
+      ]
+    },
+    {
+      "id": 42,
+      "question": "Which HTML element defines preformatted text?",
+      "qcm": [
+        { "id": 421, "text": "<pre>", "correct": true },
+        { "id": 422, "text": "<code>", "correct": false },
+        { "id": 423, "text": "<plaintext>", "correct": false },
+        { "id": 424, "text": "<samp>", "correct": false }
+      ]
+    },
+    {
+      "id": 43,
+      "question": "Which CSS pseudo-class selects every even child element?",
+      "qcm": [
+        { "id": 431, "text": ":nth-child(even)", "correct": true },
+        { "id": 432, "text": ":nth-child(2n+1)", "correct": false },
+        { "id": 433, "text": ":even", "correct": false },
+        { "id": 434, "text": ":nth-of-type(even)", "correct": false }
+      ]
+    },
+    {
+      "id": 44,
+      "question": "Which HTML attribute allows you to define a unique identifier for an element?",
+      "qcm": [
+        { "id": 441, "text": "class", "correct": false },
+        { "id": 442, "text": "id", "correct": true },
+        { "id": 443, "text": "name", "correct": false },
+        { "id": 444, "text": "ref", "correct": false }
+      ]
+    },
+    {
+      "id": 45,
+      "question": "Which CSS function lets you create a conic gradient?",
+      "qcm": [
+        { "id": 451, "text": "conic-gradient()", "correct": true },
+        { "id": 452, "text": "radial-gradient()", "correct": false },
+        { "id": 453, "text": "angle-gradient()", "correct": false },
+        { "id": 454, "text": "cone-gradient()", "correct": false }
+      ]
+    },
+    {
+      "id": 46,
+      "question": "Which HTML element is used for machine-readable date/time values?",
+      "qcm": [
+        { "id": 461, "text": "<datetime>", "correct": false },
+        { "id": 462, "text": "<time>", "correct": true },
+        { "id": 463, "text": "<data>", "correct": false },
+        { "id": 464, "text": "<moment>", "correct": false }
+      ]
+    },
+    {
+      "id": 47,
+      "question": "Which CSS property controls how content overflows an element?",
+      "qcm": [
+        { "id": 471, "text": "clip", "correct": false },
+        { "id": 472, "text": "overflow", "correct": true },
+        { "id": 473, "text": "scroll", "correct": false },
+        { "id": 474, "text": "contain", "correct": false }
+      ]
+    },
+    {
+      "id": 48,
+      "question": "Which HTML attribute disables an input control?",
+      "qcm": [
+        { "id": 481, "text": "readonly", "correct": false },
+        { "id": 482, "text": "disable", "correct": false },
+        { "id": 483, "text": "disabled", "correct": true },
+        { "id": 484, "text": "inactive", "correct": false }
+      ]
+    },
+    {
+      "id": 49,
+      "question": "Which CSS property sets the initial main size of a flex item?",
+      "qcm": [
+        { "id": 491, "text": "flex-grow", "correct": false },
+        { "id": 492, "text": "flex-shrink", "correct": false },
+        { "id": 493, "text": "flex-basis", "correct": true },
+        { "id": 494, "text": "flex-size", "correct": false }
+      ]
+    },
+    {
+      "id": 50,
+      "question": "Which HTML element represents a comment in the code but not rendered?",
+      "qcm": [
+        { "id": 501, "text": "<comment>", "correct": false },
+        { "id": 502, "text": "<!-- -->", "correct": true },
+        { "id": 503, "text": "<note>", "correct": false },
+        { "id": 504, "text": "<remarks>", "correct": false }
+      ]
+    },
+    {
+      "id": 51,
+      "question": "Which CSS property controls the stacking order of elements?",
+      "qcm": [
+        { "id": 511, "text": "z-index", "correct": true },
+        { "id": 512, "text": "position", "correct": false },
+        { "id": 513, "text": "layer", "correct": false },
+        { "id": 514, "text": "order", "correct": false }
+      ]
+    },
+    {
+      "id": 52,
+      "question": "Which HTML attribute forces a new browser tab to open for a link?",
+      "qcm": [
+        { "id": 521, "text": "target=\"_new\"", "correct": false },
+        { "id": 522, "text": "target=\"_blank\"", "correct": true },
+        { "id": 523, "text": "new-tab", "correct": false },
+        { "id": 524, "text": "rel=\"new\"", "correct": false }
+      ]
+    },
+    {
+      "id": 53,
+      "question": "Which CSS property applies a transformation like rotate or scale?",
+      "qcm": [
+        { "id": 531, "text": "transform", "correct": true },
+        { "id": 532, "text": "translate", "correct": false },
+        { "id": 533, "text": "transition", "correct": false },
+        { "id": 534, "text": "animation", "correct": false }
+      ]
+    },
+    {
+      "id": 54,
+      "question": "Which HTML element represents a scalar measurement with a known range?",
+      "qcm": [
+        { "id": 541, "text": "<meter>", "correct": true },
+        { "id": 542, "text": "<progress>", "correct": false },
+        { "id": 543, "text": "<scale>", "correct": false },
+        { "id": 544, "text": "<range>", "correct": false }
+      ]
+    },
+    {
+      "id": 55,
+      "question": "Which CSS property determines how an element’s background image is sized?",
+      "qcm": [
+        { "id": 551, "text": "background-repeat", "correct": false },
+        { "id": 552, "text": "background-size", "correct": true },
+        { "id": 553, "text": "background-clip", "correct": false },
+        { "id": 554, "text": "background-origin", "correct": false }
+      ]
+    },
+    {
+      "id": 56,
+      "question": "Which HTML element defines a description list?",
+      "qcm": [
+        { "id": 561, "text": "<list>", "correct": false },
+        { "id": 562, "text": "<dl>", "correct": true },
+        { "id": 563, "text": "<ul>", "correct": false },
+        { "id": 564, "text": "<ol>", "correct": false }
+      ]
+    },
+    {
+      "id": 57,
+      "question": "Which CSS pseudo-class selects an input when it’s invalid?",
+      "qcm": [
+        { "id": 571, "text": ":invalid", "correct": true },
+        { "id": 572, "text": ":not-valid", "correct": false },
+        { "id": 573, "text": ":error", "correct": false },
+        { "id": 574, "text": ":invalid-input", "correct": false }
+      ]
+    },
+    {
+      "id": 58,
+      "question": "Which HTML attribute links a label to a specific form control?",
+      "qcm": [
+        { "id": 581, "text": "id", "correct": false },
+        { "id": 582, "text": "for", "correct": true },
+        { "id": 583, "text": "target", "correct": false },
+        { "id": 584, "text": "control", "correct": false }
+      ]
+    },
+    {
+      "id": 59,
+      "question": "Which CSS property defines whether text overflows with ellipsis?",
+      "qcm": [
+        { "id": 591, "text": "text-overflow", "correct": true },
+        { "id": 592, "text": "overflow-text", "correct": false },
+        { "id": 593, "text": "clip-text", "correct": false },
+        { "id": 594, "text": "ellipsis", "correct": false }
+      ]
+    },
+    {
+      "id": 60,
+      "question": "Which HTML element is used to embed audio content?",
+      "qcm": [
+        { "id": 601, "text": "<sound>", "correct": false },
+        { "id": 602, "text": "<audio>", "correct": true },
+        { "id": 603, "text": "<media>", "correct": false },
+        { "id": 604, "text": "<track>", "correct": false }
+      ]
+    },
+    {
+      "id": 61,
+      "question": "Which CSS property defines the name of an animation to apply to an element?",
+      "qcm": [
+        { "id": 611, "text": "animation-name", "correct": true },
+        { "id": 612, "text": "animation-id", "correct": false },
+        { "id": 613, "text": "transition-name", "correct": false },
+        { "id": 614, "text": "anim-name", "correct": false }
+      ]
+    },
+    {
+      "id": 62,
+      "question": "Which HTML attribute provides an advisory text for an element when hovered?",
+      "qcm": [
+        { "id": 621, "text": "tooltip", "correct": false },
+        { "id": 622, "text": "hover", "correct": false },
+        { "id": 623, "text": "title", "correct": true },
+        { "id": 624, "text": "alt", "correct": false }
+      ]
+    },
+    {
+      "id": 63,
+      "question": "Which CSS property controls whether the back of a transformed element is visible?",
+      "qcm": [
+        { "id": 631, "text": "backface-visibility", "correct": true },
+        { "id": 632, "text": "visibility-back", "correct": false },
+        { "id": 633, "text": "transform-back", "correct": false },
+        { "id": 634, "text": "display-back", "correct": false }
+      ]
+    },
+    {
+      "id": 64,
+      "question": "Which HTML element represents the result of a calculation?",
+      "qcm": [
+        { "id": 641, "text": "<output>", "correct": true },
+        { "id": 642, "text": "<result>", "correct": false },
+        { "id": 643, "text": "<calc>", "correct": false },
+        { "id": 644, "text": "<sum>", "correct": false }
+      ]
+    },
+    {
+      "id": 65,
+      "question": "Which CSS pseudo-class selects elements that do not match a selector?",
+      "qcm": [
+        { "id": 651, "text": ":not()", "correct": true },
+        { "id": 652, "text": ":no()", "correct": false },
+        { "id": 653, "text": ":different()", "correct": false },
+        { "id": 654, "text": ":exclude()", "correct": false }
+      ]
+    },
+    {
+      "id": 66,
+      "question": "Which HTML attribute indicates that a form control must be filled out?",
+      "qcm": [
+        { "id": 661, "text": "mandatory", "correct": false },
+        { "id": 662, "text": "required", "correct": true },
+        { "id": 663, "text": "validate", "correct": false },
+        { "id": 664, "text": "needed", "correct": false }
+      ]
+    },
+    {
+      "id": 67,
+      "question": "Which CSS property controls the space between the content and its border?",
+      "qcm": [
+        { "id": 671, "text": "padding", "correct": true },
+        { "id": 672, "text": "margin", "correct": false },
+        { "id": 673, "text": "border-spacing", "correct": false },
+        { "id": 674, "text": "gap", "correct": false }
+      ]
+    },
+    {
+      "id": 68,
+      "question": "Which HTML element defines a self-contained piece of content like a news article?",
+      "qcm": [
+        { "id": 681, "text": "<section>", "correct": false },
+        { "id": 682, "text": "<article>", "correct": true },
+        { "id": 683, "text": "<aside>", "correct": false },
+        { "id": 684, "text": "<main>", "correct": false }
+      ]
+    },
+    {
+      "id": 69,
+      "question": "Which CSS property defines the order flex items appear in the container?",
+      "qcm": [
+        { "id": 691, "text": "flex-order", "correct": false },
+        { "id": 692, "text": "order", "correct": true },
+        { "id": 693, "text": "z-index", "correct": false },
+        { "id": 694, "text": "arrange", "correct": false }
+      ]
+    },
+    {
+      "id": 70,
+      "question": "Which HTML element is used for navigation links?",
+      "qcm": [
+        { "id": 701, "text": "<nav>", "correct": true },
+        { "id": 702, "text": "<links>", "correct": false },
+        { "id": 703, "text": "<navigate>", "correct": false },
+        { "id": 704, "text": "<menu>", "correct": false }
+      ]
+    },
+    {
+      "id": 71,
+      "question": "Which CSS property specifies how an image or video fits its container?",
+      "qcm": [
+        { "id": 711, "text": "object-fit", "correct": true },
+        { "id": 712, "text": "background-size", "correct": false },
+        { "id": 713, "text": "fit-content", "correct": false },
+        { "id": 714, "text": "scale-to-fit", "correct": false }
+      ]
+    },
+    {
+      "id": 72,
+      "question": "Which HTML element is used for grouping heading and related content?",
+      "qcm": [
+        { "id": 721, "text": "<header>", "correct": true },
+        { "id": 722, "text": "<head>", "correct": false },
+        { "id": 723, "text": "<heading>", "correct": false },
+        { "id": 724, "text": "<hgroup>", "correct": false }
+      ]
+    },
+    {
+      "id": 73,
+      "question": "Which CSS property sets the thickness of text characters?",
+      "qcm": [
+        { "id": 731, "text": "font-weight", "correct": true },
+        { "id": 732, "text": "font-size", "correct": false },
+        { "id": 733, "text": "font-thickness", "correct": false },
+        { "id": 734, "text": "text-thickness", "correct": false }
+      ]
+    },
+    {
+      "id": 74,
+      "question": "Which HTML element marks text that is no longer accurate or relevant?",
+      "qcm": [
+        { "id": 741, "text": "<del>", "correct": true },
+        { "id": 742, "text": "<strike>", "correct": false },
+        { "id": 743, "text": "<s>", "correct": false },
+        { "id": 744, "text": "<obsolete>", "correct": false }
+      ]
+    },
+    {
+      "id": 75,
+      "question": "Which CSS pseudo-class targets an element when a user hovers over it?",
+      "qcm": [
+        { "id": 751, "text": ":active", "correct": false },
+        { "id": 752, "text": ":hover", "correct": true },
+        { "id": 753, "text": ":focus", "correct": false },
+        { "id": 754, "text": ":pointer", "correct": false }
+      ]
+    },
+    {
+      "id": 76,
+      "question": "Which HTML element is used to group interactive controls within a form?",
+      "qcm": [
+        { "id": 761, "text": "<fieldset>", "correct": true },
+        { "id": 762, "text": "<group>", "correct": false },
+        { "id": 763, "text": "<formset>", "correct": false },
+        { "id": 764, "text": "<inputgroup>", "correct": false }
+      ]
+    },
+    {
+      "id": 77,
+      "question": "Which CSS property controls whether child elements are forced into a single line or can wrap?",
+      "qcm": [
+        { "id": 771, "text": "flex-wrap", "correct": true },
+        { "id": 772, "text": "wrap-content", "correct": false },
+        { "id": 773, "text": "white-space", "correct": false },
+        { "id": 774, "text": "overflow-wrap", "correct": false }
+      ]
+    },
+    {
+      "id": 78,
+      "question": "Which HTML element provides a caption or explanation for a figure?",
+      "qcm": [
+        { "id": 781, "text": "<figcaption>", "correct": true },
+        { "id": 782, "text": "<caption>", "correct": false },
+        { "id": 783, "text": "<legend>", "correct": false },
+        { "id": 784, "text": "<aside>", "correct": false }
+      ]
+    },
+    {
+      "id": 79,
+      "question": "Which CSS property defines how the background image is clipped?",
+      "qcm": [
+        { "id": 791, "text": "background-clip", "correct": true },
+        { "id": 792, "text": "clip-background", "correct": false },
+        { "id": 793, "text": "background-cut", "correct": false },
+        { "id": 794, "text": "clip-path", "correct": false }
+      ]
+    },
+    {
+      "id": 80,
+      "question": "Which HTML attribute specifies the character encoding of the page?",
+      "qcm": [
+        { "id": 801, "text": "charset", "correct": true },
+        { "id": 802, "text": "encoding", "correct": false },
+        { "id": 803, "text": "content-type", "correct": false },
+        { "id": 804, "text": "meta-type", "correct": false }
+      ]
+    },
+    {
+      "id": 81,
+      "question": "Which CSS property controls the transparency of an element?",
+      "qcm": [
+        { "id": 811, "text": "opacity", "correct": true },
+        { "id": 812, "text": "visibility", "correct": false },
+        { "id": 813, "text": "filter", "correct": false },
+        { "id": 814, "text": "transparent", "correct": false }
+      ]
+    },
+    {
+      "id": 82,
+      "question": "Which HTML attribute specifies an image to display if the main image fails to load?",
+      "qcm": [
+        { "id": 821, "text": "fallback", "correct": false },
+        { "id": 822, "text": "onerror", "correct": false },
+        { "id": 823, "text": "srcset", "correct": false },
+        { "id": 824, "text": "alt", "correct": true }
+      ]
+    },
+    {
+      "id": 83,
+      "question": "Which CSS property lets you draw shapes and text outside the element’s box?",
+      "qcm": [
+        { "id": 831, "text": "overflow", "correct": false },
+        { "id": 832, "text": "clip-path", "correct": true },
+        { "id": 833, "text": "mask", "correct": false },
+        { "id": 834, "text": "shape-outside", "correct": false }
+      ]
+    },
+    {
+      "id": 84,
+      "question": "Which HTML element defines a label for a form control?",
+      "qcm": [
+        { "id": 841, "text": "<legend>", "correct": false },
+        { "id": 842, "text": "<label>", "correct": true },
+        { "id": 843, "text": "<caption>", "correct": false },
+        { "id": 844, "text": "<mark>", "correct": false }
+      ]
+    },
+    {
+      "id": 85,
+      "question": "Which CSS function allows you to reuse a variable value?",
+      "qcm": [
+        { "id": 851, "text": "var()", "correct": true },
+        { "id": 852, "text": "use()", "correct": false },
+        { "id": 853, "text": "get()", "correct": false },
+        { "id": 854, "text": "css-var()", "correct": false }
+      ]
+    },
+    {
+      "id": 86,
+      "question": "Which HTML element is used to embed another HTML page within the current page?",
+      "qcm": [
+        { "id": 861, "text": "<iframe>", "correct": true },
+        { "id": 862, "text": "<embed>", "correct": false },
+        { "id": 863, "text": "<object>", "correct": false },
+        { "id": 864, "text": "<include>", "correct": false }
+      ]
+    },
+    {
+      "id": 87,
+      "question": "Which CSS property allows content to scroll beyond its container’s size?",
+      "qcm": [
+        { "id": 871, "text": "overflow", "correct": true },
+        { "id": 872, "text": "scroll", "correct": false },
+        { "id": 873, "text": "clip", "correct": false },
+        { "id": 874, "text": "visibility", "correct": false }
+      ]
+    },
+    {
+      "id": 88,
+      "question": "Which HTML element defines preformatted text?",
+      "qcm": [
+        { "id": 881, "text": "<code>", "correct": false },
+        { "id": 882, "text": "<pre>", "correct": true },
+        { "id": 883, "text": "<format>", "correct": false },
+        { "id": 884, "text": "<tt>", "correct": false }
+      ]
+    },
+    {
+      "id": 89,
+      "question": "Which CSS property defines how to handle white space inside an element?",
+      "qcm": [
+        { "id": 891, "text": "white-space", "correct": true },
+        { "id": 892, "text": "word-wrap", "correct": false },
+        { "id": 893, "text": "space-handling", "correct": false },
+        { "id": 894, "text": "overflow-wrap", "correct": false }
+      ]
+    },
+    {
+      "id": 90,
+      "question": "Which HTML attribute disables an input field?",
+      "qcm": [
+        { "id": 901, "text": "disabled", "correct": true },
+        { "id": 902, "text": "readonly", "correct": false },
+        { "id": 903, "text": "inactive", "correct": false },
+        { "id": 904, "text": "off", "correct": false }
+      ]
+    },
+    {
+      "id": 91,
+      "question": "Which CSS property defines the stacking order of elements?",
+      "qcm": [
+        { "id": 911, "text": "order", "correct": false },
+        { "id": 912, "text": "z-index", "correct": true },
+        { "id": 913, "text": "layer", "correct": false },
+        { "id": 914, "text": "stack", "correct": false }
+      ]
+    },
+    {
+      "id": 92,
+      "question": "Which HTML element represents scalar measurement within a known range?",
+      "qcm": [
+        { "id": 921, "text": "<meter>", "correct": true },
+        { "id": 922, "text": "<progress>", "correct": false },
+        { "id": 923, "text": "<range>", "correct": false },
+        { "id": 924, "text": "<scale>", "correct": false }
+      ]
+    },
+    {
+      "id": 93,
+      "question": "Which CSS property defines how flex items are aligned on the cross axis?",
+      "qcm": [
+        { "id": 931, "text": "align-items", "correct": true },
+        { "id": 932, "text": "justify-items", "correct": false },
+        { "id": 933, "text": "align-content", "correct": false },
+        { "id": 934, "text": "justify-content", "correct": false }
+      ]
+    },
+    {
+      "id": 94,
+      "question": "Which HTML attribute provides a hint to browsers about the expected type of input?",
+      "qcm": [
+        { "id": 941, "text": "pattern", "correct": false },
+        { "id": 942, "text": "type", "correct": true },
+        { "id": 943, "text": "inputmode", "correct": false },
+        { "id": 944, "text": "placeholder", "correct": false }
+      ]
+    },
+    {
+      "id": 95,
+      "question": "Which CSS property applies a blur or color shift to an element before it’s displayed?",
+      "qcm": [
+        { "id": 951, "text": "filter", "correct": true },
+        { "id": 952, "text": "backdrop-filter", "correct": false },
+        { "id": 953, "text": "opacity", "correct": false },
+        { "id": 954, "text": "transform", "correct": false }
+      ]
+    },
+    {
+      "id": 96,
+      "question": "Which HTML element is used to mark up variables in a document?",
+      "qcm": [
+        { "id": 961, "text": "<var>", "correct": true },
+        { "id": 962, "text": "<code>", "correct": false },
+        { "id": 963, "text": "<samp>", "correct": false },
+        { "id": 964, "text": "<abbr>", "correct": false }
+      ]
+    },
+    {
+      "id": 97,
+      "question": "Which CSS property sets the number of columns an element should span in a grid?",
+      "qcm": [
+        { "id": 971, "text": "grid-column", "correct": true },
+        { "id": 972, "text": "column-span", "correct": false },
+        { "id": 973, "text": "grid-span", "correct": false },
+        { "id": 974, "text": "span-columns", "correct": false }
+      ]
+    },
+    {
+      "id": 98,
+      "question": "Which HTML attribute specifies an image map for an <img> element?",
+      "qcm": [
+        { "id": 981, "text": "map", "correct": false },
+        { "id": 982, "text": "usemap", "correct": true },
+        { "id": 983, "text": "imagemap", "correct": false },
+        { "id": 984, "text": "srcmap", "correct": false }
+      ]
+    },
+    {
+      "id": 99,
+      "question": "Which CSS property determines whether an element is treated as a block, inline, or other layout?",
+      "qcm": [
+        { "id": 991, "text": "display", "correct": true },
+        { "id": 992, "text": "position", "correct": false },
+        { "id": 993, "text": "layout", "correct": false },
+        { "id": 994, "text": "flow", "correct": false }
+      ]
+    },
+    {
+      "id": 100,
+      "question": "Which HTML attribute specifies that an <audio> or <video> element will start automatically?",
+      "qcm": [
+        { "id": 1001, "text": "autostart", "correct": false },
+        { "id": 1002, "text": "autoplay", "correct": true },
+        { "id": 1003, "text": "play", "correct": false },
+        { "id": 1004, "text": "loopstart", "correct": false }
+      ]
+    },
+    {
+      "id": 101,
+      "question": "What does the CSS pseudo-class :is() do?",
+      "qcm": [
+        {
+          "id": 1011,
+          "text": "Selects elements that match any selector inside :is()",
+          "correct": true
+        },
+        {
+          "id": 1012,
+          "text": "Selects elements that match all selectors inside :is()",
+          "correct": false
+        },
+        { "id": 1013, "text": "Always has zero specificity", "correct": false },
+        {
+          "id": 1014,
+          "text": "Selects elements only if they have an ID",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "question": "What is the specificity of :is(.class1, #id1)?",
+      "qcm": [
+        { "id": 1021, "text": "0-0-1", "correct": false },
+        { "id": 1022, "text": "1-0-0", "correct": true },
+        { "id": 1023, "text": "0-1-0", "correct": false },
+        { "id": 1024, "text": "0-0-0", "correct": false }
+      ]
+    },
+    {
+      "id": 103,
+      "question": "Which pseudo-class always has zero specificity, no matter what’s inside?",
+      "qcm": [
+        { "id": 1031, "text": ":where()", "correct": true },
+        { "id": 1032, "text": ":is()", "correct": false },
+        { "id": 1033, "text": ":not()", "correct": false },
+        { "id": 1034, "text": ":has()", "correct": false }
+      ]
+    },
+    {
+      "id": 104,
+      "question": "Which pseudo-class lets you select elements that contain a certain child?",
+      "qcm": [
+        { "id": 1041, "text": ":has()", "correct": true },
+        { "id": 1042, "text": ":contains()", "correct": false },
+        { "id": 1043, "text": ":child()", "correct": false },
+        { "id": 1044, "text": ":focus-within()", "correct": false }
+      ]
+    },
+    {
+      "id": 105,
+      "question": "What does :not(.class1) do?",
+      "qcm": [
+        {
+          "id": 1051,
+          "text": "Selects elements that do not have class1",
+          "correct": true
+        },
+        {
+          "id": 1052,
+          "text": "Selects elements that have class1",
+          "correct": false
+        },
+        {
+          "id": 1053,
+          "text": "Always overrides other rules",
+          "correct": false
+        },
+        {
+          "id": 1054,
+          "text": "Removes class1 from the element",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "question": "If two rules target the same element, which one wins?",
+      "qcm": [
+        {
+          "id": 1061,
+          "text": "The one with higher specificity",
+          "correct": true
+        },
+        {
+          "id": 1062,
+          "text": "The first one in the CSS file",
+          "correct": false
+        },
+        { "id": 1063, "text": "The one with :where()", "correct": false },
+        { "id": 1064, "text": "The one with fewer selectors", "correct": false }
+      ]
+    },
+    {
+      "id": 107,
+      "question": "Which CSS function can be used to group multiple selectors without increasing specificity?",
+      "qcm": [
+        { "id": 1071, "text": ":where()", "correct": true },
+        { "id": 1072, "text": ":is()", "correct": false },
+        { "id": 1073, "text": ":not()", "correct": false },
+        { "id": 1074, "text": ":focus-within()", "correct": false }
+      ]
+    },
+    {
+      "id": 108,
+      "question": "What is the effect of :has(img) on a parent element?",
+      "qcm": [
+        {
+          "id": 1081,
+          "text": "Selects the parent if it contains an img child",
+          "correct": true
+        },
+        { "id": 1082, "text": "Selects all img children", "correct": false },
+        {
+          "id": 1083,
+          "text": "Removes the img from the parent",
+          "correct": false
+        },
+        { "id": 1084, "text": "Does nothing in CSS", "correct": false }
+      ]
+    },
+    {
+      "id": 109,
+      "question": "Which pseudo-class is useful for styling the first letter of an element?",
+      "qcm": [
+        { "id": 1091, "text": ":first-letter", "correct": true },
+        { "id": 1092, "text": ":first-child", "correct": false },
+        { "id": 1093, "text": ":nth-child()", "correct": false },
+        { "id": 1094, "text": ":last-letter", "correct": false }
+      ]
+    },
+    {
+      "id": 110,
+      "question": "Which pseudo-class allows selecting elements that are in focus or contain a focused element?",
+      "qcm": [
+        { "id": 1101, "text": ":focus-within", "correct": true },
+        { "id": 1102, "text": ":focus", "correct": false },
+        { "id": 1103, "text": ":hover", "correct": false },
+        { "id": 1104, "text": ":active", "correct": false }
+      ]
+    },
+    {
+      "id": 111,
+      "question": "Which pseudo-class selects only elements that are empty?",
+      "qcm": [
+        { "id": 1111, "text": ":empty", "correct": true },
+        { "id": 1112, "text": ":blank", "correct": false },
+        { "id": 1113, "text": ":null", "correct": false },
+        { "id": 1114, "text": ":none", "correct": false }
+      ]
+    },
+    {
+      "id": 112,
+      "question": "What is the difference between :is() and :where()?",
+      "qcm": [
+        {
+          "id": 1121,
+          "text": ":is() takes the max specificity; :where() always has zero specificity",
+          "correct": true
+        },
+        {
+          "id": 1122,
+          "text": ":is() always has zero specificity; :where() takes the max specificity",
+          "correct": false
+        },
+        {
+          "id": 1123,
+          "text": ":is() and :where() are identical",
+          "correct": false
+        },
+        { "id": 1124, "text": ":is() is deprecated", "correct": false }
+      ]
+    },
+    {
+      "id": 113,
+      "question": "How does :not() affect specificity?",
+      "qcm": [
+        {
+          "id": 1131,
+          "text": "It inherits the specificity of the selectors inside",
+          "correct": true
+        },
+        { "id": 1132, "text": "Always zero specificity", "correct": false },
+        { "id": 1133, "text": "Always highest specificity", "correct": false },
+        {
+          "id": 1134,
+          "text": "Removes specificity from other rules",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "question": "Which pseudo-class selects all children of a given parent that are odd-numbered?",
+      "qcm": [
+        { "id": 1141, "text": ":nth-child(odd)", "correct": true },
+        { "id": 1142, "text": ":first-child", "correct": false },
+        { "id": 1143, "text": ":nth-of-type(even)", "correct": false },
+        { "id": 1144, "text": ":last-child", "correct": false }
+      ]
+    },
+    {
+      "id": 115,
+      "question": "Which pseudo-class can select multiple elements with the same parent in a single rule?",
+      "qcm": [
+        { "id": 1151, "text": ":is()", "correct": true },
+        { "id": 1152, "text": ":where()", "correct": false },
+        { "id": 1153, "text": ":has()", "correct": false },
+        { "id": 1154, "text": ":not()", "correct": false }
+      ]
+    },
+    {
+      "id": 116,
+      "question": "Which pseudo-class lets you select the last element of its type?",
+      "qcm": [
+        { "id": 1161, "text": ":last-of-type", "correct": true },
+        { "id": 1162, "text": ":last-child", "correct": false },
+        { "id": 1163, "text": ":nth-last-child", "correct": false },
+        { "id": 1164, "text": ":only-child", "correct": false }
+      ]
+    },
+    {
+      "id": 117,
+      "question": "Which pseudo-class lets you style elements that are disabled?",
+      "qcm": [
+        { "id": 1171, "text": ":disabled", "correct": true },
+        { "id": 1172, "text": ":inactive", "correct": false },
+        { "id": 1173, "text": ":readonly", "correct": false },
+        { "id": 1174, "text": ":unavailable", "correct": false }
+      ]
+    },
+    {
+      "id": 118,
+      "question": "Which CSS function allows chaining multiple conditions in one selector without increasing specificity?",
+      "qcm": [
+        { "id": 1181, "text": ":where()", "correct": true },
+        { "id": 1182, "text": ":is()", "correct": false },
+        { "id": 1183, "text": ":not()", "correct": false },
+        { "id": 1184, "text": ":has()", "correct": false }
+      ]
+    },
+    {
+      "id": 119,
+      "question": "Which pseudo-class would you use to style an element that is the only child of its parent?",
+      "qcm": [
+        { "id": 1191, "text": ":only-child", "correct": true },
+        { "id": 1192, "text": ":empty", "correct": false },
+        { "id": 1193, "text": ":first-child", "correct": false },
+        { "id": 1194, "text": ":last-child", "correct": false }
+      ]
+    },
+    {
+      "id": 120,
+      "question": "Which pseudo-class can style an element based on the number of its siblings?",
+      "qcm": [
+        { "id": 1201, "text": ":nth-child()", "correct": true },
+        { "id": 1202, "text": ":only-of-type", "correct": false },
+        { "id": 1203, "text": ":nth-last-child()", "correct": false },
+        { "id": 1204, "text": ":first-of-type", "correct": false }
+      ]
+    }
+  ]
+}
