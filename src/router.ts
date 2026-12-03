@@ -6,32 +6,31 @@ const router: Router = createRouter({
     {
       name: "home",
       path: "/",
-      component: () => import("./components/Home.vue"),
+      component: () => import("@/pages/HomePage.vue"),
     },
     {
       name: "quizz",
       path: "/quizz/:id",
-      component: () => import("./components/Quizz.vue"),
+      component: () => import("@/pages/QuizzPage.vue"),
     },
     {
       name: "login",
       path: "/login",
-      component: () => import("./components/Login.vue"),
+      component: () => import("@/pages/LoginPage.vue"),
     },
     {
       name: "register",
       path: "/register",
-      component: () => import("./components/Register.vue"),
+      component: () => import("@/pages/RegisterPage.vue"),
     },
-     {
+    {
       name: "account",
       path: "/account",
-      component: () => import("./components/Account.vue"),
+      component: () => import("@/pages/AccountPage.vue"),
     },
-
     {
       path: "/:404(.*)",
-      component: () => import("./components/QuatreCentQuatre.vue"),
+      component: () => import("@/pages/QuatreCentQuatrePage.vue"),
     },
   ],
 });

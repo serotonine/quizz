@@ -1,3 +1,22 @@
+<script setup lang="ts">
+import type { PropType } from "vue";
+import type { QuizzItem } from "@/composables/interfaces";
+
+const props = defineProps({
+  quizzList: {
+      type: Array as PropType<{ id: string; title: string; data: any[] }[]>,
+      required: true,
+    },
+    currentQuizz: {
+      type: Array as PropType<QuizzItem[]>,
+      required: false,
+    },
+
+});
+const emits = defineEmits(['set-current-quizz']);
+
+</script>
+
 <template>
   <h3>Choose a quizz</h3>
   <div class="flex gap-2 border-2 border-slate-600 p-4 w-5xl mx-auto">
@@ -12,21 +31,3 @@
     </button>
   </div>
 </template>
-<script lang="ts">
-import type { PropType } from "vue";
-import type { QuizzItem } from "../composables/interfaces";
-
-export default {
-  props: {
-    quizzList: {
-      type: Array as PropType<{ id: string; title: string; data: any[] }[]>,
-      required: true,
-    },
-    currentQuizz: {
-      type: Array as PropType<QuizzItem[]>,
-      required: false,
-    },
-  },
-  emits: ["set-current-quizz"],
-};
-</script>

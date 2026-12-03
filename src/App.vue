@@ -10,7 +10,7 @@ import jquery from "./assets/quizz/jquery.json";
 import { shuffle } from "./composables/arrays-utils.ts";
 import { type QuizzItem } from "./composables/interfaces.ts";
 // Components.
-import Header from "./components/Header.vue";
+import TheHeader from "@/components/TheHeader.vue";
 import { useRouter } from "vue-router";
 
 const router = useRouter();
@@ -58,8 +58,8 @@ function setCurrentQuizz(id: string) {
 </script>
 
 <template>
-  <Header></Header>
-  <main>
+  <TheHeader />
+  <main class="container mx-auto">
     <RouterView v-slot="{ Component }">
       <component
         :is="Component"
