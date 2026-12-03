@@ -1,0 +1,1 @@
+<template><p>This is the Account vue</p></template>

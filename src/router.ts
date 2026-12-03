@@ -13,11 +13,26 @@ const router: Router = createRouter({
       path: "/quizz/:id",
       component: () => import("./components/Quizz.vue"),
     },
+    {
+      name: "login",
+      path: "/login",
+      component: () => import("./components/Login.vue"),
+    },
+    {
+      name: "register",
+      path: "/register",
+      component: () => import("./components/Register.vue"),
+    },
+     {
+      name: "account",
+      path: "/account",
+      component: () => import("./components/Account.vue"),
+    },
 
-    // {
-    //   path: "/:404(.*)",
-    //   component: () => import("./pages/QuatreCentQuatre.vue"),
-    // },
+    {
+      path: "/:404(.*)",
+      component: () => import("./components/QuatreCentQuatre.vue"),
+    },
   ],
 });
 // Navigation guards.

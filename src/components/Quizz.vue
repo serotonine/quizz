@@ -106,6 +106,7 @@
     </section>
   </div>
 </template>
+
 <script lang="ts">
 import type { PropType } from "vue";
 import { ref, computed } from "vue";
