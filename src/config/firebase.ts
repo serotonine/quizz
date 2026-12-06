@@ -2,9 +2,12 @@
 
 import { initializeApp } from "firebase/app";
 import type { FirebaseApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-import type { Analytics } from "firebase/analytics";
-import { getAuth, GithubAuthProvider, signInWithPopup } from "firebase/auth";
+import { Firestore } from "firebase/firestore";
+import { getFirestore } from "firebase/firestore";
+/* import { getAnalytics } from "firebase/analytics";
+import type { Analytics } from "firebase/analytics"; */
+/* , signInWithPopup */
+import { getAuth, GithubAuthProvider } from "firebase/auth";
 import type { Auth } from "firebase/auth";
 
 
@@ -20,11 +23,11 @@ const firebaseConfig = {
 };
 
 // Init Firebase and assign explicits types.
-const app: FirebaseApp = initializeApp(firebaseConfig);
-const analytics: Analytics = getAnalytics(app);
-const auth: Auth = getAuth(app);
+const firebaseApp: FirebaseApp = initializeApp(firebaseConfig);
+const firestore: Firestore = getFirestore(firebaseApp);
+const firebaseAuth: Auth = getAuth(firebaseApp);
 // GitHub Provider.
-const githubProvider = new GithubAuthProvider();
+const githubProvider = new GithubAuthProvider(); 
 
-// Export services with alias to avoid conflicts.
-export { app as firebaseApp, analytics as firebaseAnalytics, auth as firebaseAuth, githubProvider, signInWithPopup };
+
+export { firebaseApp, firebaseAuth, githubProvider, firestore}; 

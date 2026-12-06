@@ -19,7 +19,7 @@
 </template>
 <script lang="ts">
 import { onMounted, ref, computed } from "vue";
-import { type QuizzItem } from "././composables/interfaces.ts";
+import { type QuizzItem } from "@/composables/interfaces.ts";
 export default {
   props: ["currentQuizz"],
   setup(props, context, emit) {
@@ -29,8 +29,6 @@ export default {
     const displayCount = computed(() => `${count.value}/${quizzLg.value}`);
     const currentQuestion = computed<QuizzItem>(() => props.currentQuizz ? props.currentQuizz[count.value] : null );
     const validation = function(event:Event):void{
-     
-      
       // Store response.
       const responseId:EventTarget = event?.target?.id;
       results.set(currentQuestion.value.id, Number(responseId));

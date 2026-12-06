@@ -59,7 +59,7 @@ function setCurrentQuizz(id: string) {
 
 <template>
   <TheHeader />
-  <main class="container mx-auto">
+  <main class="container mx-auto py-10">
     <RouterView v-slot="{ Component }">
       <component
         :is="Component"

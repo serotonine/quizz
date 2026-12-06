@@ -1,4 +1,8 @@
 import { createRouter, createWebHistory, type Router } from "vue-router";
+// Stores.
+import { useAuthStore } from "@/stores/authStore";
+
+
 
 const router: Router = createRouter({
   history: createWebHistory(),
@@ -17,6 +21,14 @@ const router: Router = createRouter({
       name: "login",
       path: "/login",
       component: () => import("@/pages/LoginPage.vue"),
+      beforeEnter: async (to,from)=> {
+       const authStore = useAuthStore();
+      await authStore.authReady;
+       if(authStore.user){
+          return { name: "home" };
+
+        }
+      }
     },
     {
       name: "register",
@@ -27,6 +39,13 @@ const router: Router = createRouter({
       name: "account",
       path: "/account",
       component: () => import("@/pages/AccountPage.vue"),
+      beforeEnter: async (to,from)=> {
+       const authStore = useAuthStore();
+      await authStore.authReady;
+       if(!authStore.user){
+          return { name: "home" };
+        }
+      }
     },
     {
       path: "/:404(.*)",
